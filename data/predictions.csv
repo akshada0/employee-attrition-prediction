@@ -1,0 +1,1471 @@
+EmployeeNumber,Department,JobRole,Age,Gender,MaritalStatus,OverTime,MonthlyIncome,YearsAtCompany,Attrition,AttritionProbability,RiskCategory
+1,Sales,Manager,56,Male,Married,No,12602,7,Yes,0.0023,Low
+2,Research & Development,Research Scientist,40,Male,Single,No,8583,3,No,0.2209,Medium
+3,Sales,Sales Executive,18,Male,Divorced,No,4098,0,No,0.1488,Medium
+4,Sales,Sales Executive,40,Male,Married,No,12281,11,No,0.027,Low
+5,Research & Development,Laboratory Technician,37,Male,Single,No,12912,9,No,0.1047,Low
+6,Human Resources,Human Resources,37,Female,Married,Yes,7636,1,Yes,0.4289,Medium
+7,Sales,Sales Executive,39,Male,Divorced,No,9516,1,No,0.0583,Low
+8,Sales,Manager,37,Female,Married,No,13858,1,No,0.0679,Low
+9,Research & Development,Laboratory Technician,37,Male,Single,No,10514,8,No,0.1098,Low
+10,Research & Development,Laboratory Technician,43,Male,Married,No,6771,1,Yes,0.1621,Medium
+11,Research & Development,Laboratory Technician,32,Male,Married,No,7460,3,No,0.0583,Low
+12,Sales,Sales Executive,28,Male,Married,Yes,4673,4,Yes,0.4136,Medium
+13,Research & Development,Manufacturing Director,60,Female,Married,Yes,18300,12,No,0.0171,Low
+14,Sales,Sales Executive,31,Male,Divorced,No,6234,8,No,0.0586,Low
+15,Research & Development,Manufacturing Director,38,Female,Married,No,9532,5,No,0.0544,Low
+16,Research & Development,Research Scientist,24,Male,Divorced,No,4899,2,No,0.1775,Medium
+17,Research & Development,Research Director,38,Female,Single,Yes,14606,17,No,0.2928,Medium
+18,Research & Development,Laboratory Technician,29,Male,Married,Yes,5831,4,No,0.3241,Medium
+19,Sales,Manager,33,Male,Married,Yes,13411,2,No,0.1031,Low
+20,Research & Development,Laboratory Technician,46,Female,Married,No,10862,3,No,0.1836,Medium
+21,Sales,Sales Executive,41,Male,Divorced,Yes,9509,3,No,0.056,Low
+22,Research & Development,Healthcare Representative,42,Female,Married,Yes,14399,3,No,0.0381,Low
+23,Human Resources,Human Resources,21,Male,Divorced,No,7528,1,No,0.1664,Medium
+24,Sales,Sales Representative,54,Female,Married,No,16448,7,No,0.0147,Low
+25,Sales,Sales Executive,26,Female,Married,No,6400,2,No,0.2549,Medium
+26,Research & Development,Manufacturing Director,51,Male,Married,Yes,16165,2,No,0.0095,Low
+27,Research & Development,Healthcare Representative,46,Female,Single,No,15790,9,No,0.0124,Low
+28,Research & Development,Manufacturing Director,42,Female,Single,No,8730,4,No,0.1116,Low
+29,Research & Development,Laboratory Technician,29,Male,Divorced,No,5446,3,No,0.1446,Low
+30,Sales,Sales Representative,38,Male,Married,Yes,13594,5,No,0.0618,Low
+31,Sales,Sales Representative,33,Female,Married,Yes,3660,4,Yes,0.5178,High
+32,Human Resources,Manager,37,Female,Single,No,13194,8,No,0.0369,Low
+33,Research & Development,Laboratory Technician,35,Female,Single,Yes,8151,5,No,0.7431,High
+34,Research & Development,Laboratory Technician,19,Female,Divorced,No,5499,1,No,0.0804,Low
+35,Research & Development,Healthcare Representative,47,Male,Married,No,11082,7,No,0.0235,Low
+36,Research & Development,Laboratory Technician,36,Male,Single,Yes,6507,12,No,0.7146,High
+37,Research & Development,Healthcare Representative,33,Male,Married,Yes,4043,7,No,0.4055,Medium
+38,Research & Development,Laboratory Technician,32,Male,Divorced,Yes,7277,2,No,0.1913,Medium
+39,Research & Development,Research Scientist,40,Female,Married,No,12697,1,No,0.0606,Low
+40,Sales,Sales Representative,29,Female,Divorced,Yes,6354,2,Yes,0.3843,Medium
+41,Research & Development,Research Scientist,18,Female,Married,No,3959,0,Yes,0.3097,Medium
+42,Sales,Sales Executive,41,Female,Divorced,No,11186,5,No,0.0418,Low
+43,Sales,Sales Executive,42,Female,Divorced,No,14423,4,No,0.012,Low
+44,Research & Development,Healthcare Representative,35,Male,Divorced,No,4512,5,Yes,0.0946,Low
+45,Sales,Manager,27,Male,Single,No,14573,4,No,0.0779,Low
+46,Sales,Sales Executive,38,Male,Married,No,10878,7,No,0.0782,Low
+47,Research & Development,Research Scientist,24,Female,Divorced,No,7995,2,Yes,0.2727,Medium
+48,Research & Development,Research Director,28,Male,Single,No,12629,3,Yes,0.0701,Low
+49,Sales,Sales Executive,30,Female,Single,No,11223,2,No,0.0496,Low
+50,Research & Development,Research Scientist,45,Male,Married,No,12501,6,No,0.0215,Low
+51,Research & Development,Research Scientist,34,Male,Married,Yes,8272,6,Yes,0.584,High
+52,Research & Development,Laboratory Technician,33,Male,Married,No,6897,6,No,0.2963,Medium
+53,Sales,Manager,55,Male,Single,Yes,16990,2,No,0.1318,Low
+54,Sales,Sales Representative,40,Male,Married,No,11498,3,No,0.022,Low
+55,Sales,Sales Representative,40,Male,Married,Yes,9100,14,No,0.2895,Medium
+56,Sales,Sales Executive,34,Male,Divorced,Yes,12718,11,No,0.0577,Low
+57,Research & Development,Laboratory Technician,32,Male,Single,No,10822,5,No,0.1315,Low
+58,Research & Development,Laboratory Technician,18,Male,Divorced,No,4807,0,No,0.1044,Low
+59,Research & Development,Research Scientist,46,Female,Married,No,8072,2,No,0.0686,Low
+60,Research & Development,Research Scientist,41,Male,Married,No,14632,5,No,0.0235,Low
+61,Sales,Sales Executive,35,Male,Single,No,11392,6,No,0.0696,Low
+62,Research & Development,Research Scientist,36,Female,Married,No,7965,4,Yes,0.1831,Medium
+63,Research & Development,Laboratory Technician,44,Male,Single,No,14158,4,No,0.0217,Low
+64,Sales,Sales Representative,23,Female,Married,No,7499,2,Yes,0.1837,Medium
+65,Research & Development,Research Scientist,32,Female,Single,Yes,4919,5,Yes,0.8786,High
+66,Research & Development,Laboratory Technician,27,Female,Married,No,5466,4,No,0.1817,Medium
+67,Research & Development,Healthcare Representative,53,Male,Single,No,11130,2,No,0.0032,Low
+68,Research & Development,Healthcare Representative,45,Female,Divorced,No,16341,1,No,0.0033,Low
+69,Research & Development,Healthcare Representative,18,Male,Married,Yes,6132,0,No,0.7288,High
+70,Research & Development,Laboratory Technician,23,Male,Married,Yes,4454,2,No,0.5166,High
+71,Research & Development,Healthcare Representative,36,Male,Single,Yes,8025,9,No,0.4529,High
+72,Research & Development,Research Scientist,33,Male,Single,No,7266,7,Yes,0.0857,Low
+73,Sales,Sales Executive,25,Male,Married,No,3792,2,No,0.4537,High
+74,Research & Development,Research Scientist,55,Female,Married,No,12003,4,No,0.0388,Low
+75,Research & Development,Laboratory Technician,40,Male,Divorced,Yes,14444,11,Yes,0.2166,Medium
+76,Research & Development,Laboratory Technician,41,Male,Single,No,8780,1,No,0.0841,Low
+77,Research & Development,Research Scientist,31,Male,Single,No,6273,4,No,0.1749,Medium
+78,Sales,Sales Representative,44,Male,Married,No,10024,12,No,0.0434,Low
+79,Research & Development,Laboratory Technician,34,Female,Divorced,No,13364,4,No,0.0528,Low
+80,Sales,Sales Executive,34,Female,Married,Yes,11345,9,No,0.3078,Medium
+81,Sales,Sales Executive,42,Female,Married,No,6982,5,No,0.0506,Low
+82,Research & Development,Laboratory Technician,22,Female,Single,No,7669,0,No,0.2571,Medium
+83,Sales,Sales Executive,51,Female,Single,Yes,13685,5,No,0.1078,Low
+84,Research & Development,Laboratory Technician,39,Male,Single,No,8672,6,No,0.2262,Medium
+85,Research & Development,Research Scientist,49,Male,Married,No,15843,5,No,0.0074,Low
+86,Research & Development,Healthcare Representative,27,Male,Married,No,10994,2,No,0.0912,Low
+87,Sales,Manager,29,Male,Single,Yes,11613,5,No,0.2538,Medium
+88,Research & Development,Laboratory Technician,27,Female,Married,Yes,5203,1,No,0.7889,High
+89,Research & Development,Manufacturing Director,39,Female,Single,No,7376,4,No,0.2501,Medium
+90,Research & Development,Healthcare Representative,38,Male,Single,Yes,7265,7,No,0.4735,High
+91,Research & Development,Research Director,33,Male,Married,No,13999,4,No,0.0308,Low
+92,Sales,Sales Executive,28,Female,Single,No,8379,5,No,0.1085,Low
+93,Research & Development,Research Director,26,Female,Divorced,No,14084,2,No,0.0671,Low
+94,Research & Development,Research Director,37,Female,Divorced,No,15264,2,No,0.0202,Low
+95,Research & Development,Healthcare Representative,33,Female,Married,No,7694,6,No,0.1105,Low
+96,Research & Development,Laboratory Technician,31,Female,Single,Yes,9649,6,No,0.4369,Medium
+97,Research & Development,Research Scientist,51,Male,Divorced,Yes,15951,8,No,0.0392,Low
+98,Research & Development,Research Scientist,36,Male,Single,No,14351,3,No,0.0349,Low
+99,Research & Development,Laboratory Technician,48,Male,Married,No,7676,6,No,0.0174,Low
+100,Human Resources,Human Resources,32,Male,Married,No,4773,6,No,0.0792,Low
+101,Sales,Sales Executive,39,Female,Single,No,11183,4,No,0.0782,Low
+102,Sales,Sales Executive,37,Female,Single,No,6100,1,No,0.0672,Low
+103,Research & Development,Laboratory Technician,22,Male,Divorced,No,5714,1,Yes,0.4631,High
+104,Human Resources,Manager,50,Male,Divorced,Yes,17553,6,No,0.0609,Low
+105,Sales,Sales Executive,36,Male,Married,No,13889,10,No,0.0164,Low
+106,Sales,Sales Executive,44,Male,Single,Yes,12364,11,No,0.1159,Low
+107,Research & Development,Healthcare Representative,30,Female,Married,No,8573,5,No,0.3468,Medium
+108,Research & Development,Healthcare Representative,36,Female,Married,Yes,11747,9,No,0.4145,Medium
+109,Research & Development,Research Director,29,Female,Married,No,13144,4,No,0.01,Low
+110,Sales,Manager,48,Male,Divorced,Yes,15429,19,No,0.0869,Low
+111,Research & Development,Research Director,40,Female,Married,No,12666,7,No,0.0398,Low
+112,Research & Development,Laboratory Technician,40,Female,Single,Yes,14012,7,Yes,0.1255,Low
+113,Research & Development,Laboratory Technician,49,Female,Married,No,7145,7,No,0.093,Low
+114,Research & Development,Research Scientist,47,Male,Married,No,11059,8,No,0.1008,Low
+115,Research & Development,Manufacturing Director,44,Male,Single,No,18568,11,No,0.0153,Low
+116,Sales,Manager,24,Male,Married,Yes,12353,2,Yes,0.1435,Low
+117,Sales,Sales Executive,31,Male,Married,No,10655,6,No,0.0347,Low
+118,Sales,Sales Executive,28,Male,Single,No,8531,5,Yes,0.223,Medium
+119,Research & Development,Research Scientist,44,Female,Divorced,Yes,8859,6,No,0.3943,Medium
+120,Research & Development,Research Scientist,39,Male,Single,No,4870,6,No,0.147,Medium
+121,Research & Development,Research Scientist,24,Male,Divorced,No,8178,4,Yes,0.0708,Low
+122,Research & Development,Research Scientist,35,Male,Married,No,5963,9,No,0.0476,Low
+123,Research & Development,Research Director,24,Female,Married,No,12171,5,No,0.0542,Low
+124,Research & Development,Laboratory Technician,37,Male,Married,No,9111,4,No,0.031,Low
+125,Research & Development,Healthcare Representative,22,Male,Divorced,No,8483,2,No,0.068,Low
+126,Research & Development,Manufacturing Director,42,Female,Married,No,11417,2,No,0.022,Low
+127,Research & Development,Research Scientist,40,Male,Married,No,9184,11,No,0.0697,Low
+128,Research & Development,Research Scientist,54,Male,Divorced,No,8404,9,No,0.0303,Low
+129,Research & Development,Healthcare Representative,45,Female,Divorced,Yes,14810,16,No,0.0082,Low
+130,Research & Development,Research Scientist,33,Male,Married,No,10886,7,No,0.0396,Low
+131,Research & Development,Research Director,44,Male,Single,No,14054,10,No,0.011,Low
+132,Sales,Sales Executive,24,Female,Married,No,4501,3,No,0.3197,Medium
+133,Research & Development,Manufacturing Director,28,Male,Single,Yes,6387,5,Yes,0.759,High
+134,Research & Development,Healthcare Representative,40,Male,Single,Yes,6799,7,Yes,0.3336,Medium
+135,Research & Development,Research Scientist,18,Male,Divorced,Yes,6042,0,No,0.7416,High
+136,Research & Development,Research Scientist,37,Male,Married,No,5333,7,No,0.1098,Low
+137,Human Resources,Manager,28,Male,Single,No,12192,5,No,0.1448,Low
+138,Research & Development,Research Scientist,38,Male,Married,No,12229,12,No,0.0195,Low
+139,Sales,Sales Executive,27,Male,Single,No,5920,1,Yes,0.4026,Medium
+140,Research & Development,Laboratory Technician,41,Female,Single,No,8506,9,No,0.0242,Low
+141,Research & Development,Research Scientist,37,Male,Single,No,7280,4,Yes,0.5855,High
+142,Research & Development,Healthcare Representative,50,Female,Divorced,No,11193,9,No,0.1823,Medium
+143,Sales,Sales Representative,37,Male,Single,No,4363,6,No,0.2826,Medium
+144,Research & Development,Laboratory Technician,30,Male,Single,No,8601,6,Yes,0.1766,Medium
+145,Research & Development,Healthcare Representative,35,Male,Married,No,12321,12,No,0.0115,Low
+146,Research & Development,Research Scientist,25,Male,Divorced,No,9318,1,No,0.0573,Low
+147,Research & Development,Research Scientist,41,Male,Single,Yes,11988,13,Yes,0.2532,Medium
+148,Research & Development,Manufacturing Director,42,Male,Married,No,12436,12,No,0.0094,Low
+149,Research & Development,Research Director,59,Female,Single,No,14038,8,No,0.0329,Low
+150,Research & Development,Research Scientist,31,Male,Married,No,7266,6,No,0.1765,Medium
+151,Sales,Sales Executive,35,Male,Single,No,7338,8,No,0.11,Low
+152,Sales,Sales Executive,32,Female,Married,No,8337,11,No,0.0751,Low
+153,Research & Development,Healthcare Representative,39,Male,Married,Yes,9662,6,No,0.5115,High
+154,Research & Development,Research Scientist,40,Female,Divorced,No,8675,7,No,0.2133,Medium
+155,Research & Development,Laboratory Technician,37,Female,Divorced,No,7752,5,No,0.1933,Medium
+156,Sales,Sales Representative,47,Male,Single,No,7640,5,Yes,0.0828,Low
+157,Research & Development,Laboratory Technician,31,Male,Divorced,No,10009,10,No,0.0414,Low
+158,Sales,Sales Executive,46,Female,Married,No,6622,5,No,0.2809,Medium
+159,Sales,Sales Executive,42,Female,Married,No,6864,6,No,0.2106,Medium
+160,Sales,Sales Executive,37,Female,Divorced,No,10453,6,No,0.2013,Medium
+161,Research & Development,Laboratory Technician,34,Male,Single,No,11021,6,No,0.0446,Low
+162,Sales,Manager,59,Male,Single,No,18202,3,No,0.0169,Low
+163,Research & Development,Manufacturing Director,30,Male,Married,No,8673,8,No,0.1011,Low
+164,Research & Development,Manufacturing Director,40,Male,Married,Yes,6111,1,No,0.5135,High
+165,Research & Development,Research Director,30,Male,Married,Yes,12508,3,No,0.1673,Medium
+166,Research & Development,Laboratory Technician,53,Female,Divorced,No,16124,23,No,0.012,Low
+167,Sales,Sales Executive,45,Male,Married,No,9323,6,No,0.0316,Low
+168,Sales,Manager,31,Female,Single,No,13582,4,No,0.0336,Low
+169,Research & Development,Research Scientist,42,Male,Married,No,13950,2,No,0.0139,Low
+170,Human Resources,Human Resources,39,Female,Single,Yes,9372,4,Yes,0.591,High
+171,Research & Development,Healthcare Representative,32,Male,Married,No,4586,4,No,0.0985,Low
+172,Research & Development,Research Scientist,44,Female,Single,No,14118,12,No,0.0382,Low
+173,Research & Development,Laboratory Technician,41,Female,Single,No,10689,7,No,0.248,Medium
+174,Sales,Sales Executive,39,Male,Married,Yes,5506,8,No,0.5581,High
+175,Research & Development,Research Scientist,37,Female,Married,No,12410,3,No,0.0228,Low
+176,Research & Development,Laboratory Technician,41,Male,Married,No,15162,8,No,0.0122,Low
+177,Research & Development,Research Scientist,39,Male,Single,No,7797,6,No,0.0535,Low
+178,Human Resources,Human Resources,38,Male,Divorced,Yes,6853,6,No,0.2783,Medium
+179,Sales,Manager,31,Female,Married,No,14524,8,No,0.0197,Low
+180,Sales,Sales Representative,52,Female,Single,No,14446,17,No,0.026,Low
+181,Sales,Sales Executive,28,Male,Married,No,6566,8,No,0.2444,Medium
+182,Sales,Sales Executive,41,Male,Divorced,No,9031,0,No,0.0587,Low
+183,Research & Development,Research Scientist,34,Male,Divorced,Yes,6173,5,No,0.4883,High
+184,Research & Development,Research Scientist,53,Male,Single,No,12217,2,No,0.0322,Low
+185,Sales,Manager,29,Female,Married,No,12488,0,No,0.0489,Low
+186,Sales,Sales Executive,30,Male,Married,No,5061,1,No,0.1033,Low
+187,Research & Development,Research Scientist,28,Male,Divorced,No,8601,6,No,0.072,Low
+188,Research & Development,Healthcare Representative,40,Female,Married,No,5056,8,No,0.074,Low
+189,Sales,Sales Executive,25,Female,Single,No,4501,5,No,0.5239,High
+190,Research & Development,Research Scientist,33,Male,Divorced,No,9044,9,No,0.0224,Low
+191,Sales,Sales Executive,18,Male,Single,Yes,4379,0,Yes,0.8,High
+192,Research & Development,Manufacturing Director,39,Male,Single,No,14618,5,No,0.0078,Low
+193,Research & Development,Healthcare Representative,32,Male,Single,No,10080,4,No,0.0563,Low
+194,Sales,Sales Executive,24,Male,Divorced,No,3763,2,No,0.1521,Medium
+195,Research & Development,Research Director,47,Male,Married,No,14540,7,No,0.012,Low
+196,Research & Development,Healthcare Representative,25,Male,Divorced,No,7987,4,No,0.08,Low
+197,Research & Development,Healthcare Representative,44,Female,Married,No,6350,8,No,0.0745,Low
+198,Sales,Sales Executive,31,Male,Single,No,7461,1,Yes,0.0847,Low
+199,Research & Development,Research Scientist,51,Female,Divorced,Yes,7854,5,No,0.1858,Medium
+200,Research & Development,Healthcare Representative,44,Male,Single,No,18315,6,No,0.0175,Low
+201,Sales,Sales Executive,28,Female,Married,No,3879,2,No,0.3393,Medium
+202,Human Resources,Human Resources,29,Female,Married,No,6646,2,No,0.0785,Low
+203,Research & Development,Healthcare Representative,42,Female,Divorced,No,9668,1,No,0.0299,Low
+204,Research & Development,Research Scientist,35,Male,Single,No,11314,2,No,0.0231,Low
+205,Research & Development,Healthcare Representative,35,Male,Married,Yes,10551,11,No,0.1036,Low
+206,Research & Development,Research Director,48,Female,Divorced,Yes,12585,1,No,0.1401,Low
+207,Research & Development,Healthcare Representative,30,Male,Divorced,No,7481,2,No,0.1146,Low
+208,Sales,Sales Executive,38,Male,Divorced,Yes,4444,7,No,0.8425,High
+209,Research & Development,Research Director,46,Male,Single,No,13444,8,No,0.1113,Low
+210,Research & Development,Laboratory Technician,44,Female,Divorced,Yes,9060,6,Yes,0.3301,Medium
+211,Sales,Sales Representative,36,Male,Divorced,No,5834,2,No,0.3272,Medium
+212,Research & Development,Healthcare Representative,34,Male,Married,No,4485,2,No,0.0833,Low
+213,Research & Development,Healthcare Representative,21,Female,Divorced,No,5499,1,No,0.3112,Medium
+214,Sales,Sales Executive,27,Male,Single,No,7989,2,No,0.2941,Medium
+215,Sales,Sales Executive,40,Male,Divorced,Yes,12529,4,No,0.1352,Low
+216,Sales,Sales Executive,36,Male,Single,No,11052,6,No,0.0829,Low
+217,Research & Development,Laboratory Technician,38,Male,Single,No,6473,5,No,0.1834,Medium
+218,Research & Development,Laboratory Technician,46,Male,Married,No,17249,2,No,0.0161,Low
+219,Sales,Sales Executive,26,Male,Married,Yes,6132,4,No,0.3138,Medium
+220,Research & Development,Laboratory Technician,35,Male,Married,No,4272,7,No,0.3818,Medium
+221,Research & Development,Healthcare Representative,39,Female,Single,No,5500,5,Yes,0.3068,Medium
+222,Research & Development,Research Director,31,Male,Divorced,No,13015,5,No,0.0427,Low
+223,Sales,Sales Executive,50,Male,Married,No,17321,10,No,0.0106,Low
+224,Human Resources,Human Resources,45,Female,Married,No,11299,5,No,0.0138,Low
+225,Research & Development,Manufacturing Director,40,Male,Single,No,11291,6,No,0.0484,Low
+226,Sales,Sales Executive,53,Female,Married,No,11973,5,No,0.0045,Low
+227,Research & Development,Research Scientist,24,Female,Married,No,7421,2,No,0.1894,Medium
+228,Research & Development,Healthcare Representative,37,Male,Married,No,7368,5,No,0.1403,Low
+229,Research & Development,Research Director,40,Male,Single,No,14217,7,No,0.1056,Low
+230,Research & Development,Healthcare Representative,29,Female,Single,No,8345,7,No,0.1205,Low
+231,Research & Development,Research Director,40,Female,Divorced,No,12943,1,No,0.0697,Low
+232,Research & Development,Research Director,27,Female,Married,Yes,12966,6,No,0.3399,Medium
+233,Human Resources,Human Resources,43,Male,Married,No,10051,7,No,0.0114,Low
+234,Research & Development,Manufacturing Director,47,Female,Divorced,No,11202,13,No,0.0351,Low
+235,Sales,Sales Executive,39,Male,Divorced,No,11351,2,No,0.0409,Low
+236,Sales,Manager,20,Female,Married,Yes,12173,1,No,0.4216,Medium
+237,Research & Development,Research Scientist,28,Female,Divorced,No,9456,4,No,0.0641,Low
+238,Sales,Sales Executive,42,Male,Single,No,7799,1,No,0.0453,Low
+239,Research & Development,Research Director,37,Male,Divorced,No,14046,1,No,0.0343,Low
+240,Research & Development,Research Scientist,18,Female,Married,No,6768,0,No,0.2398,Medium
+241,Sales,Sales Representative,48,Female,Married,Yes,14920,7,No,0.1392,Low
+242,Sales,Sales Executive,38,Male,Married,No,7912,5,No,0.0893,Low
+243,Research & Development,Research Director,30,Female,Single,Yes,12119,1,No,0.2864,Medium
+244,Research & Development,Research Director,46,Male,Divorced,No,12094,8,No,0.0194,Low
+245,Research & Development,Laboratory Technician,31,Male,Married,Yes,4700,3,Yes,0.5023,High
+246,Sales,Sales Representative,31,Male,Married,No,10372,7,No,0.2701,Medium
+247,Research & Development,Laboratory Technician,40,Male,Married,No,13302,6,No,0.0243,Low
+248,Research & Development,Manufacturing Director,53,Male,Single,No,16796,19,No,0.0246,Low
+249,Research & Development,Manufacturing Director,52,Male,Divorced,No,13858,6,No,0.0056,Low
+250,Research & Development,Healthcare Representative,40,Male,Married,No,11607,4,No,0.0072,Low
+251,Sales,Sales Executive,41,Male,Single,No,10506,7,No,0.1473,Medium
+252,Sales,Sales Executive,44,Female,Single,Yes,10916,8,No,0.2112,Medium
+253,Research & Development,Manufacturing Director,26,Male,Divorced,No,5106,5,No,0.1883,Medium
+254,Research & Development,Laboratory Technician,43,Male,Divorced,No,10994,6,No,0.0281,Low
+255,Research & Development,Laboratory Technician,30,Female,Married,No,9503,2,Yes,0.1687,Medium
+256,Sales,Sales Executive,40,Female,Single,No,11559,4,Yes,0.0503,Low
+257,Sales,Sales Executive,35,Female,Divorced,No,7208,7,No,0.1233,Low
+258,Research & Development,Healthcare Representative,42,Male,Divorced,No,8856,8,No,0.0356,Low
+259,Research & Development,Research Scientist,38,Male,Single,Yes,11391,1,Yes,0.2204,Medium
+260,Research & Development,Laboratory Technician,18,Male,Married,No,7287,0,No,0.1069,Low
+261,Research & Development,Research Director,39,Female,Single,Yes,12498,11,No,0.2237,Medium
+262,Sales,Sales Executive,43,Male,Single,No,18672,3,No,0.009,Low
+263,Research & Development,Healthcare Representative,41,Male,Married,No,13077,11,No,0.031,Low
+264,Research & Development,Research Scientist,36,Male,Divorced,No,8715,5,No,0.1208,Low
+265,Sales,Manager,52,Male,Married,Yes,14220,6,No,0.0124,Low
+266,Research & Development,Healthcare Representative,40,Male,Divorced,No,11531,1,No,0.0542,Low
+267,Research & Development,Research Director,41,Male,Married,No,14676,5,No,0.0062,Low
+268,Research & Development,Research Scientist,46,Male,Married,No,14545,7,No,0.0315,Low
+269,Research & Development,Laboratory Technician,40,Male,Single,No,13537,6,No,0.1936,Medium
+270,Research & Development,Healthcare Representative,29,Male,Single,No,9025,5,Yes,0.0757,Low
+271,Research & Development,Research Scientist,18,Male,Divorced,No,4232,0,No,0.3202,Medium
+272,Research & Development,Research Scientist,33,Female,Single,Yes,5847,2,Yes,0.8282,High
+273,Research & Development,Research Scientist,44,Male,Married,No,15656,7,No,0.0048,Low
+274,Research & Development,Research Director,34,Male,Divorced,No,12300,1,No,0.0643,Low
+275,Sales,Sales Representative,44,Female,Single,No,11486,13,No,0.2466,Medium
+276,Research & Development,Manufacturing Director,38,Male,Married,Yes,11411,5,No,0.2651,Medium
+277,Research & Development,Healthcare Representative,49,Male,Divorced,No,10538,10,No,0.0103,Low
+278,Research & Development,Laboratory Technician,34,Male,Married,No,5698,0,Yes,0.1054,Low
+279,Sales,Sales Executive,41,Female,Married,No,9983,8,No,0.0188,Low
+280,Sales,Sales Executive,42,Male,Single,Yes,9722,3,No,0.3353,Medium
+281,Research & Development,Manufacturing Director,51,Male,Single,No,5293,6,Yes,0.0319,Low
+282,Research & Development,Research Scientist,22,Male,Single,No,3969,2,No,0.6729,High
+283,Research & Development,Research Director,33,Female,Divorced,Yes,13658,6,No,0.4887,High
+284,Research & Development,Healthcare Representative,45,Male,Married,No,4785,9,No,0.1246,Low
+285,Research & Development,Laboratory Technician,51,Female,Divorced,No,12672,5,No,0.0719,Low
+286,Research & Development,Manufacturing Director,39,Male,Married,No,16820,13,No,0.0534,Low
+287,Research & Development,Research Scientist,34,Male,Married,Yes,10673,5,No,0.2196,Medium
+288,Research & Development,Research Director,44,Female,Married,No,14393,5,No,0.0235,Low
+289,Research & Development,Research Director,45,Male,Married,Yes,13136,5,No,0.0742,Low
+290,Research & Development,Research Director,34,Male,Married,No,11980,6,No,0.0091,Low
+291,Sales,Sales Executive,40,Female,Divorced,No,10998,2,No,0.0361,Low
+292,Research & Development,Research Scientist,48,Female,Divorced,No,10810,3,No,0.0423,Low
+293,Sales,Sales Executive,54,Male,Single,Yes,15830,11,No,0.1164,Low
+294,Research & Development,Research Scientist,44,Female,Married,No,6543,10,No,0.0477,Low
+295,Sales,Sales Executive,37,Male,Divorced,Yes,8323,5,No,0.2822,Medium
+296,Sales,Sales Executive,37,Male,Married,No,7532,8,No,0.1278,Low
+297,Human Resources,Manager,42,Female,Single,No,12583,4,No,0.0361,Low
+298,Sales,Sales Executive,36,Female,Single,No,10357,4,No,0.0962,Low
+299,Sales,Sales Executive,39,Male,Married,No,12499,6,No,0.0178,Low
+300,Research & Development,Healthcare Representative,27,Male,Single,Yes,6065,5,Yes,0.5019,High
+301,Sales,Sales Executive,49,Male,Divorced,Yes,8101,7,No,0.1226,Low
+302,Research & Development,Healthcare Representative,27,Female,Married,No,5589,3,No,0.2657,Medium
+303,Research & Development,Manufacturing Director,33,Male,Single,No,9589,2,No,0.0666,Low
+304,Research & Development,Research Director,38,Male,Divorced,Yes,13165,10,No,0.1008,Low
+305,Sales,Sales Executive,55,Male,Married,No,11354,14,No,0.0203,Low
+306,Research & Development,Laboratory Technician,33,Female,Married,No,8527,1,Yes,0.2802,Medium
+307,Research & Development,Manufacturing Director,31,Male,Married,No,7942,7,No,0.0888,Low
+308,Research & Development,Laboratory Technician,32,Female,Divorced,No,8073,5,No,0.1539,Medium
+309,Research & Development,Laboratory Technician,52,Male,Married,Yes,11871,3,No,0.0662,Low
+310,Research & Development,Laboratory Technician,18,Female,Single,Yes,4653,0,Yes,0.9312,High
+311,Research & Development,Research Scientist,28,Male,Married,No,5073,2,No,0.3438,Medium
+312,Research & Development,Healthcare Representative,60,Male,Divorced,No,8186,5,No,0.0527,Low
+313,Research & Development,Research Scientist,42,Female,Divorced,No,11379,6,No,0.0321,Low
+314,Research & Development,Research Scientist,27,Male,Single,No,8130,4,No,0.1243,Low
+315,Research & Development,Research Scientist,37,Male,Divorced,Yes,8479,5,No,0.679,High
+316,Research & Development,Healthcare Representative,38,Female,Single,No,7239,3,Yes,0.1408,Low
+317,Research & Development,Laboratory Technician,45,Male,Divorced,No,10991,7,No,0.0262,Low
+318,Sales,Sales Representative,54,Female,Married,Yes,14759,9,Yes,0.0284,Low
+319,Research & Development,Healthcare Representative,40,Male,Married,No,10165,3,No,0.0269,Low
+320,Sales,Sales Executive,32,Female,Divorced,No,7987,2,Yes,0.2387,Medium
+321,Sales,Sales Representative,44,Female,Married,No,10709,3,No,0.0731,Low
+322,Research & Development,Laboratory Technician,31,Male,Married,No,5362,4,No,0.5829,High
+323,Research & Development,Research Scientist,28,Male,Single,Yes,6827,5,Yes,0.7224,High
+324,Research & Development,Manufacturing Director,21,Male,Single,No,6158,2,No,0.5324,High
+325,Sales,Manager,23,Male,Married,No,13128,4,Yes,0.1049,Low
+326,Sales,Sales Executive,29,Male,Married,Yes,7337,3,Yes,0.3711,Medium
+327,Sales,Sales Executive,26,Female,Married,No,5100,5,No,0.1393,Low
+328,Research & Development,Research Scientist,40,Male,Married,No,5046,2,No,0.3335,Medium
+329,Research & Development,Laboratory Technician,26,Female,Married,No,6161,2,No,0.1268,Low
+330,Research & Development,Manufacturing Director,18,Female,Single,No,4618,0,No,0.3508,Medium
+331,Sales,Sales Executive,28,Male,Divorced,No,7900,3,Yes,0.0435,Low
+332,Research & Development,Manufacturing Director,33,Male,Married,Yes,5766,5,No,0.2885,Medium
+333,Sales,Sales Executive,32,Female,Married,Yes,5123,1,Yes,0.7128,High
+334,Sales,Sales Representative,51,Male,Single,Yes,17804,2,No,0.0803,Low
+335,Research & Development,Manufacturing Director,31,Female,Married,No,8367,8,No,0.0659,Low
+336,Research & Development,Manufacturing Director,45,Male,Married,No,12371,3,No,0.024,Low
+337,Research & Development,Research Scientist,37,Male,Married,No,14087,14,No,0.0096,Low
+338,Sales,Sales Executive,37,Male,Single,Yes,5389,7,No,0.504,High
+339,Research & Development,Laboratory Technician,29,Male,Married,Yes,8057,1,Yes,0.5892,High
+340,Sales,Sales Executive,36,Male,Married,No,5552,8,Yes,0.0561,Low
+341,Research & Development,Research Scientist,30,Male,Single,Yes,8533,7,Yes,0.4778,High
+342,Human Resources,Human Resources,39,Male,Divorced,No,15334,5,No,0.0234,Low
+343,Sales,Sales Representative,35,Male,Single,No,9928,7,No,0.1472,Medium
+344,Research & Development,Research Scientist,28,Male,Divorced,No,7362,1,No,0.2211,Medium
+345,Sales,Sales Representative,46,Male,Single,No,9350,6,No,0.1613,Medium
+346,Sales,Sales Executive,41,Male,Married,No,6043,3,No,0.0299,Low
+347,Sales,Sales Representative,33,Male,Married,Yes,11493,5,No,0.097,Low
+348,Research & Development,Laboratory Technician,38,Female,Married,No,7908,4,No,0.0717,Low
+349,Research & Development,Laboratory Technician,36,Male,Married,Yes,5803,5,No,0.521,High
+350,Research & Development,Manufacturing Director,29,Male,Married,Yes,11648,5,Yes,0.1776,Medium
+351,Research & Development,Research Director,38,Female,Married,No,13224,4,No,0.0975,Low
+352,Research & Development,Laboratory Technician,31,Female,Single,Yes,10006,3,Yes,0.4597,High
+353,Research & Development,Laboratory Technician,28,Male,Single,No,7387,1,Yes,0.3271,Medium
+354,Research & Development,Manufacturing Director,22,Female,Married,No,8311,1,Yes,0.1882,Medium
+355,Research & Development,Healthcare Representative,34,Female,Single,No,5526,2,Yes,0.4003,Medium
+356,Research & Development,Research Scientist,42,Female,Married,No,5703,6,Yes,0.1589,Medium
+357,Sales,Sales Executive,31,Male,Single,No,5237,2,No,0.3763,Medium
+358,Sales,Sales Executive,60,Male,Single,No,8504,3,No,0.0613,Low
+359,Research & Development,Research Director,45,Female,Married,Yes,13878,3,No,0.213,Medium
+360,Research & Development,Laboratory Technician,49,Male,Married,No,8772,4,No,0.2856,Medium
+361,Sales,Sales Executive,44,Female,Divorced,Yes,6187,7,No,0.2284,Medium
+362,Research & Development,Research Director,54,Male,Single,Yes,13944,5,No,0.2311,Medium
+363,Research & Development,Laboratory Technician,30,Female,Single,Yes,8536,5,Yes,0.8247,High
+364,Research & Development,Research Scientist,18,Female,Married,No,6814,0,No,0.1857,Medium
+365,Sales,Sales Executive,33,Male,Married,No,11322,9,No,0.0228,Low
+366,Research & Development,Research Scientist,42,Male,Married,No,5257,7,No,0.1245,Low
+367,Sales,Sales Executive,38,Female,Divorced,No,12669,6,No,0.0341,Low
+368,Sales,Sales Executive,39,Female,Married,No,7834,2,No,0.1517,Medium
+369,Research & Development,Healthcare Representative,49,Female,Married,No,8911,8,No,0.0155,Low
+370,Sales,Sales Representative,40,Female,Divorced,Yes,11176,6,No,0.3804,Medium
+371,Sales,Sales Executive,44,Male,Single,Yes,13613,7,No,0.0776,Low
+372,Research & Development,Laboratory Technician,29,Female,Married,No,10474,6,No,0.0775,Low
+373,Research & Development,Research Scientist,27,Female,Single,Yes,5010,4,Yes,0.8818,High
+374,Research & Development,Research Director,52,Male,Single,No,17258,4,No,0.02,Low
+375,Research & Development,Research Scientist,38,Male,Divorced,No,5214,9,No,0.167,Medium
+376,Research & Development,Manufacturing Director,31,Female,Married,No,11901,8,No,0.0342,Low
+377,Sales,Sales Executive,31,Female,Divorced,Yes,7671,9,Yes,0.3694,Medium
+378,Research & Development,Manufacturing Director,31,Female,Married,No,6210,10,No,0.1231,Low
+379,Research & Development,Laboratory Technician,31,Male,Divorced,No,5983,10,No,0.1462,Low
+380,Sales,Sales Representative,25,Female,Divorced,No,6683,6,Yes,0.5731,High
+381,Research & Development,Research Scientist,23,Male,Divorced,No,5447,2,No,0.093,Low
+382,Sales,Manager,35,Male,Divorced,No,12408,3,No,0.0216,Low
+383,Sales,Sales Executive,32,Male,Single,No,11465,1,No,0.0532,Low
+384,Research & Development,Healthcare Representative,47,Female,Married,Yes,16364,3,No,0.0375,Low
+385,Research & Development,Healthcare Representative,40,Female,Married,No,8218,5,No,0.0937,Low
+386,Human Resources,Manager,39,Male,Married,No,12965,5,No,0.0434,Low
+387,Sales,Sales Executive,30,Female,Single,Yes,5270,4,Yes,0.6681,High
+388,Human Resources,Human Resources,36,Female,Married,No,6534,3,No,0.067,Low
+389,Research & Development,Research Scientist,40,Male,Single,No,12954,1,No,0.022,Low
+390,Sales,Sales Executive,43,Male,Single,No,5064,4,No,0.1998,Medium
+391,Research & Development,Manufacturing Director,36,Female,Divorced,Yes,14089,2,No,0.05,Low
+392,Research & Development,Research Director,47,Male,Married,No,13842,6,No,0.0463,Low
+393,Research & Development,Research Director,37,Female,Divorced,Yes,11579,8,No,0.1289,Low
+394,Sales,Sales Executive,44,Male,Single,No,13614,4,No,0.0078,Low
+395,Research & Development,Manufacturing Director,33,Male,Divorced,No,11106,2,Yes,0.0398,Low
+396,Research & Development,Healthcare Representative,21,Female,Single,No,8207,2,No,0.156,Medium
+397,Sales,Manager,39,Male,Married,No,13101,7,No,0.0141,Low
+398,Research & Development,Research Scientist,44,Male,Married,No,10130,8,No,0.0324,Low
+399,Research & Development,Laboratory Technician,42,Male,Divorced,No,17607,9,No,0.0026,Low
+400,Research & Development,Healthcare Representative,41,Female,Single,No,10211,4,No,0.0712,Low
+401,Research & Development,Laboratory Technician,34,Male,Divorced,Yes,8880,3,Yes,0.5088,High
+402,Sales,Sales Executive,30,Female,Divorced,No,7833,7,No,0.3101,Medium
+403,Sales,Manager,42,Male,Single,No,14074,0,No,0.0192,Low
+404,Research & Development,Research Director,41,Male,Single,No,13253,3,No,0.0297,Low
+405,Human Resources,Manager,32,Male,Divorced,Yes,14098,8,No,0.0387,Low
+406,Sales,Sales Representative,47,Male,Divorced,No,10550,5,No,0.0128,Low
+407,Research & Development,Research Scientist,29,Male,Married,Yes,7181,1,Yes,0.3845,Medium
+408,Sales,Sales Executive,32,Male,Married,No,12644,7,No,0.01,Low
+409,Research & Development,Laboratory Technician,52,Male,Married,No,19009,4,No,0.002,Low
+410,Human Resources,Human Resources,45,Male,Married,No,9358,1,No,0.0364,Low
+411,Sales,Sales Executive,34,Male,Divorced,No,5624,7,No,0.2401,Medium
+412,Sales,Sales Executive,40,Male,Divorced,No,9170,6,No,0.0335,Low
+413,Research & Development,Laboratory Technician,38,Male,Married,No,8663,6,No,0.0766,Low
+414,Sales,Sales Representative,18,Male,Married,No,3402,0,Yes,0.6117,High
+415,Research & Development,Laboratory Technician,29,Female,Single,Yes,6603,2,Yes,0.6811,High
+416,Research & Development,Laboratory Technician,37,Female,Divorced,No,11736,7,No,0.0449,Low
+417,Research & Development,Research Scientist,34,Female,Single,No,10692,6,No,0.1113,Low
+418,Sales,Sales Executive,39,Male,Married,No,13027,12,No,0.009,Low
+419,Research & Development,Healthcare Representative,47,Female,Married,No,8312,3,No,0.0814,Low
+420,Sales,Sales Executive,34,Male,Single,No,9171,9,No,0.0598,Low
+421,Sales,Sales Executive,27,Male,Single,No,6191,6,No,0.3809,Medium
+422,Research & Development,Healthcare Representative,40,Male,Divorced,Yes,6947,5,No,0.3862,Medium
+423,Research & Development,Laboratory Technician,34,Female,Divorced,No,10978,6,No,0.0372,Low
+424,Research & Development,Research Scientist,36,Female,Married,Yes,9961,0,No,0.2255,Medium
+425,Research & Development,Laboratory Technician,34,Female,Married,No,3966,5,No,0.2829,Medium
+426,Sales,Sales Executive,57,Male,Married,Yes,15155,9,No,0.0162,Low
+427,Research & Development,Manufacturing Director,18,Female,Married,Yes,4500,0,No,0.8795,High
+428,Sales,Sales Executive,34,Female,Married,Yes,14524,12,No,0.0194,Low
+429,Research & Development,Research Scientist,37,Male,Married,No,10209,8,No,0.1167,Low
+430,Sales,Sales Executive,30,Male,Married,Yes,7258,6,No,0.228,Medium
+431,Sales,Sales Executive,45,Female,Divorced,Yes,6241,3,Yes,0.2801,Medium
+432,Sales,Sales Executive,44,Male,Married,Yes,9474,9,No,0.0937,Low
+433,Sales,Sales Representative,37,Male,Divorced,No,10458,2,No,0.1438,Low
+434,Sales,Sales Executive,35,Female,Married,No,15555,5,No,0.0067,Low
+435,Research & Development,Manufacturing Director,36,Female,Married,No,5783,8,No,0.0898,Low
+436,Research & Development,Laboratory Technician,36,Male,Married,Yes,12939,9,No,0.1132,Low
+437,Research & Development,Laboratory Technician,36,Female,Married,Yes,8301,4,No,0.3414,Medium
+438,Research & Development,Research Scientist,35,Female,Married,Yes,12046,12,Yes,0.1925,Medium
+439,Sales,Sales Representative,39,Male,Divorced,No,10887,14,No,0.1085,Low
+440,Research & Development,Research Director,44,Female,Divorced,Yes,13984,3,No,0.0316,Low
+441,Sales,Sales Executive,26,Female,Married,Yes,5059,3,Yes,0.3954,Medium
+442,Research & Development,Research Scientist,28,Female,Married,Yes,7338,5,Yes,0.4723,High
+443,Sales,Manager,21,Male,Married,No,12216,1,No,0.075,Low
+444,Research & Development,Laboratory Technician,45,Male,Single,No,17444,14,No,0.0304,Low
+445,Research & Development,Research Scientist,39,Male,Married,Yes,12801,12,No,0.1777,Medium
+446,Sales,Sales Executive,42,Male,Married,No,14177,5,No,0.0172,Low
+447,Human Resources,Human Resources,24,Male,Divorced,No,4646,3,Yes,0.3531,Medium
+448,Research & Development,Healthcare Representative,53,Male,Divorced,No,12095,11,No,0.009,Low
+449,Research & Development,Manufacturing Director,32,Male,Single,Yes,9366,7,No,0.481,High
+450,Research & Development,Research Director,39,Male,Married,No,13079,4,No,0.0083,Low
+451,Research & Development,Laboratory Technician,45,Female,Married,No,17918,3,No,0.0173,Low
+452,Sales,Sales Executive,28,Male,Married,No,6237,5,Yes,0.2052,Medium
+453,Sales,Sales Executive,32,Female,Single,No,7607,2,No,0.2647,Medium
+454,Research & Development,Laboratory Technician,39,Male,Single,Yes,10745,5,No,0.2459,Medium
+455,Research & Development,Research Scientist,60,Female,Married,No,16491,4,No,0.0038,Low
+456,Research & Development,Research Scientist,40,Male,Divorced,No,12186,2,No,0.0093,Low
+457,Human Resources,Human Resources,51,Male,Single,Yes,14853,5,No,0.1079,Low
+458,Research & Development,Manufacturing Director,48,Female,Divorced,Yes,12031,5,No,0.1026,Low
+459,Sales,Sales Executive,40,Male,Married,No,13513,3,No,0.0249,Low
+460,Research & Development,Laboratory Technician,28,Female,Married,Yes,7838,7,No,0.4398,High
+461,Research & Development,Manufacturing Director,47,Male,Married,No,8779,9,No,0.1476,Medium
+462,Research & Development,Manufacturing Director,24,Male,Single,No,5146,2,Yes,0.3144,Medium
+463,Sales,Sales Representative,51,Male,Married,No,15269,10,No,0.0077,Low
+464,Research & Development,Healthcare Representative,39,Female,Married,Yes,14444,12,No,0.0332,Low
+465,Research & Development,Manufacturing Director,18,Male,Divorced,No,5995,0,No,0.1481,Medium
+466,Sales,Sales Executive,34,Male,Single,No,5196,3,No,0.3527,Medium
+467,Research & Development,Laboratory Technician,43,Female,Single,No,10864,10,No,0.0775,Low
+468,Sales,Sales Executive,35,Male,Single,Yes,13567,5,Yes,0.1,Low
+469,Research & Development,Research Scientist,43,Male,Single,Yes,7797,7,No,0.3741,Medium
+470,Research & Development,Research Scientist,29,Male,Single,Yes,11155,3,Yes,0.3537,Medium
+471,Research & Development,Research Scientist,25,Female,Married,Yes,7233,2,No,0.515,High
+472,Research & Development,Laboratory Technician,36,Male,Married,No,13255,10,No,0.0631,Low
+473,Research & Development,Laboratory Technician,37,Male,Married,Yes,8569,8,No,0.267,Medium
+474,Research & Development,Research Scientist,34,Male,Married,Yes,4221,5,No,0.6925,High
+475,Research & Development,Healthcare Representative,48,Female,Single,No,15543,3,No,0.0575,Low
+476,Research & Development,Research Director,29,Male,Single,Yes,12529,4,Yes,0.2996,Medium
+477,Research & Development,Research Scientist,40,Male,Married,Yes,9073,3,No,0.142,Low
+478,Research & Development,Research Director,38,Female,Divorced,No,13417,1,Yes,0.0389,Low
+479,Research & Development,Research Scientist,23,Male,Single,No,8149,2,No,0.2292,Medium
+480,Research & Development,Research Director,25,Female,Single,No,12942,1,No,0.0206,Low
+481,Research & Development,Research Director,37,Female,Divorced,No,14350,12,No,0.0501,Low
+482,Research & Development,Research Scientist,55,Female,Married,No,17639,3,No,0.0126,Low
+483,Research & Development,Healthcare Representative,42,Male,Married,No,10033,2,No,0.0354,Low
+484,Research & Development,Research Director,21,Male,Married,No,13598,1,No,0.0221,Low
+485,Research & Development,Research Director,18,Female,Single,No,12521,0,No,0.1742,Medium
+486,Research & Development,Research Director,44,Male,Married,No,17621,8,No,0.0054,Low
+487,Research & Development,Laboratory Technician,36,Male,Divorced,No,8561,2,No,0.059,Low
+488,Research & Development,Research Scientist,47,Male,Married,No,10294,11,No,0.0046,Low
+489,Research & Development,Healthcare Representative,29,Male,Single,No,6847,3,No,0.1443,Low
+490,Research & Development,Manufacturing Director,40,Male,Single,Yes,9070,11,Yes,0.1846,Medium
+491,Sales,Sales Executive,45,Male,Married,No,8027,1,No,0.0238,Low
+492,Research & Development,Laboratory Technician,33,Male,Single,Yes,11743,10,No,0.3864,Medium
+493,Sales,Sales Executive,33,Female,Single,No,10920,4,No,0.1038,Low
+494,Research & Development,Research Scientist,37,Male,Single,No,8951,1,No,0.1513,Medium
+495,Sales,Sales Representative,42,Male,Single,No,11731,7,No,0.1291,Low
+496,Research & Development,Research Scientist,37,Male,Single,Yes,10889,7,No,0.2541,Medium
+497,Research & Development,Healthcare Representative,46,Female,Married,No,10293,7,No,0.0576,Low
+498,Research & Development,Healthcare Representative,33,Female,Single,No,11199,9,No,0.3038,Medium
+499,Research & Development,Laboratory Technician,25,Male,Married,Yes,6234,4,No,0.7262,High
+500,Research & Development,Laboratory Technician,55,Female,Married,Yes,17851,6,No,0.0314,Low
+501,Sales,Sales Executive,32,Male,Married,No,8598,1,No,0.0234,Low
+502,Sales,Manager,32,Male,Single,Yes,13092,5,No,0.1829,Medium
+503,Sales,Sales Representative,36,Male,Married,No,10922,4,No,0.0711,Low
+504,Research & Development,Laboratory Technician,38,Female,Divorced,No,6981,7,Yes,0.1349,Low
+505,Research & Development,Research Scientist,34,Female,Married,Yes,14762,12,No,0.0942,Low
+506,Sales,Sales Executive,37,Female,Married,No,11241,4,Yes,0.2611,Medium
+507,Research & Development,Laboratory Technician,37,Male,Married,Yes,11003,9,No,0.2287,Medium
+508,Sales,Manager,39,Male,Married,Yes,13048,5,No,0.1308,Low
+509,Research & Development,Healthcare Representative,18,Male,Married,No,4644,0,Yes,0.339,Medium
+510,Research & Development,Research Scientist,54,Male,Single,Yes,17818,0,No,0.0737,Low
+511,Research & Development,Healthcare Representative,36,Female,Married,No,6016,5,No,0.0584,Low
+512,Sales,Sales Executive,42,Female,Married,No,8614,2,No,0.0327,Low
+513,Research & Development,Healthcare Representative,25,Male,Married,Yes,3982,2,Yes,0.5205,High
+514,Research & Development,Research Scientist,33,Female,Married,No,6309,3,No,0.3275,Medium
+515,Research & Development,Manufacturing Director,31,Male,Divorced,No,10550,7,No,0.0691,Low
+516,Research & Development,Research Director,50,Male,Married,Yes,12702,11,No,0.0899,Low
+517,Research & Development,Research Scientist,32,Male,Single,No,6633,7,No,0.096,Low
+518,Sales,Sales Representative,44,Female,Single,No,9887,1,No,0.0839,Low
+519,Research & Development,Research Director,31,Male,Married,No,13197,3,No,0.0223,Low
+520,Sales,Sales Executive,33,Male,Divorced,No,14318,3,No,0.0094,Low
+521,Sales,Sales Executive,35,Male,Married,No,11591,9,No,0.0462,Low
+522,Research & Development,Manufacturing Director,49,Female,Divorced,No,15206,3,No,0.0071,Low
+523,Research & Development,Laboratory Technician,20,Male,Single,Yes,5545,1,Yes,0.7256,High
+524,Research & Development,Research Scientist,25,Female,Married,No,3875,3,No,0.5669,High
+525,Research & Development,Laboratory Technician,19,Female,Divorced,No,6699,1,No,0.3049,Medium
+526,Research & Development,Healthcare Representative,27,Female,Married,No,6209,5,No,0.0431,Low
+527,Human Resources,Human Resources,30,Male,Divorced,Yes,7571,5,Yes,0.1689,Medium
+528,Human Resources,Human Resources,22,Male,Divorced,No,4143,3,Yes,0.3279,Medium
+529,Sales,Sales Representative,30,Male,Married,Yes,11264,9,No,0.2607,Medium
+530,Research & Development,Laboratory Technician,19,Female,Married,No,4640,1,No,0.5888,High
+531,Sales,Sales Representative,28,Female,Divorced,No,8057,4,Yes,0.4144,Medium
+532,Sales,Sales Executive,48,Male,Married,No,11569,10,No,0.0187,Low
+533,Research & Development,Research Director,41,Male,Single,No,13440,10,Yes,0.2476,Medium
+534,Research & Development,Manufacturing Director,39,Male,Married,No,9986,6,No,0.0179,Low
+535,Research & Development,Research Scientist,28,Male,Married,No,10977,7,No,0.0583,Low
+536,Research & Development,Research Director,23,Male,Single,No,12480,4,No,0.0693,Low
+537,Research & Development,Laboratory Technician,27,Female,Single,No,5291,4,No,0.3945,Medium
+538,Research & Development,Research Scientist,37,Male,Single,No,6911,4,Yes,0.0507,Low
+539,Research & Development,Research Scientist,45,Male,Single,No,13723,7,No,0.1405,Low
+540,Sales,Sales Representative,45,Male,Married,No,6433,5,No,0.0854,Low
+541,Human Resources,Human Resources,43,Female,Married,No,11985,3,No,0.1266,Low
+542,Research & Development,Research Scientist,30,Male,Married,No,4810,6,No,0.3204,Medium
+543,Sales,Sales Executive,37,Female,Married,No,4649,10,Yes,0.2755,Medium
+544,Human Resources,Human Resources,34,Male,Married,Yes,11004,8,No,0.402,Medium
+545,Research & Development,Laboratory Technician,35,Male,Single,No,6115,2,No,0.2928,Medium
+546,Research & Development,Laboratory Technician,55,Male,Married,No,17815,9,No,0.0017,Low
+547,Research & Development,Research Scientist,21,Female,Married,No,7029,1,Yes,0.4938,High
+548,Research & Development,Research Scientist,35,Male,Single,No,13948,12,No,0.0294,Low
+549,Sales,Sales Executive,48,Male,Married,No,13152,8,No,0.0304,Low
+550,Research & Development,Laboratory Technician,24,Female,Divorced,Yes,5165,2,Yes,0.4407,High
+551,Research & Development,Manufacturing Director,31,Male,Married,No,6650,8,Yes,0.3356,Medium
+552,Research & Development,Research Scientist,32,Male,Married,No,8573,7,No,0.0786,Low
+553,Research & Development,Research Scientist,35,Male,Divorced,Yes,12470,7,No,0.1159,Low
+554,Sales,Sales Executive,23,Male,Single,Yes,3911,3,Yes,0.7595,High
+555,Research & Development,Laboratory Technician,42,Female,Divorced,No,11827,8,No,0.0345,Low
+556,Research & Development,Laboratory Technician,43,Male,Married,No,16706,1,No,0.0419,Low
+557,Research & Development,Healthcare Representative,42,Male,Married,Yes,13766,6,No,0.0502,Low
+558,Research & Development,Laboratory Technician,29,Male,Single,No,8205,2,Yes,0.2508,Medium
+559,Research & Development,Laboratory Technician,38,Female,Married,Yes,15156,7,No,0.0825,Low
+560,Research & Development,Manufacturing Director,29,Male,Single,Yes,10706,7,Yes,0.6456,High
+561,Research & Development,Research Scientist,34,Male,Married,No,6400,5,No,0.0604,Low
+562,Research & Development,Laboratory Technician,56,Female,Married,Yes,5684,4,Yes,0.3107,Medium
+563,Sales,Sales Executive,38,Female,Married,No,10945,6,No,0.15,Medium
+564,Research & Development,Laboratory Technician,26,Male,Divorced,Yes,4558,4,No,0.7026,High
+565,Research & Development,Research Scientist,39,Male,Married,No,9085,8,No,0.0751,Low
+566,Sales,Sales Representative,25,Female,Divorced,No,7918,3,No,0.2436,Medium
+567,Sales,Manager,26,Male,Married,Yes,14989,6,No,0.162,Medium
+568,Research & Development,Research Scientist,28,Female,Single,No,5662,3,Yes,0.3627,Medium
+569,Research & Development,Manufacturing Director,33,Male,Married,No,11698,4,No,0.0454,Low
+570,Research & Development,Healthcare Representative,45,Male,Single,Yes,13938,7,No,0.0412,Low
+571,Research & Development,Research Scientist,42,Male,Divorced,No,14180,6,No,0.0077,Low
+572,Sales,Sales Representative,42,Male,Single,Yes,15196,5,Yes,0.2186,Medium
+573,Research & Development,Manufacturing Director,27,Male,Married,No,6968,4,No,0.0378,Low
+574,Sales,Manager,32,Male,Single,No,14749,2,No,0.0154,Low
+575,Sales,Manager,39,Female,Married,Yes,13865,3,No,0.0517,Low
+576,Research & Development,Research Scientist,31,Male,Single,No,5822,2,No,0.1127,Low
+577,Sales,Sales Executive,34,Male,Single,No,10819,7,No,0.0692,Low
+578,Research & Development,Laboratory Technician,41,Male,Married,No,13272,5,No,0.1066,Low
+579,Sales,Sales Executive,34,Male,Single,Yes,9777,11,Yes,0.4003,Medium
+580,Research & Development,Laboratory Technician,39,Female,Single,Yes,7016,7,Yes,0.703,High
+581,Research & Development,Research Director,51,Male,Married,No,17495,4,No,0.0028,Low
+582,Research & Development,Research Scientist,35,Male,Married,Yes,4897,3,Yes,0.5256,High
+583,Research & Development,Laboratory Technician,48,Female,Married,No,7428,0,No,0.0983,Low
+584,Research & Development,Healthcare Representative,42,Male,Single,No,11136,5,No,0.1527,Medium
+585,Sales,Sales Executive,24,Female,Single,No,4783,2,Yes,0.3129,Medium
+586,Research & Development,Laboratory Technician,27,Male,Married,No,4194,5,Yes,0.257,Medium
+587,Research & Development,Research Director,29,Male,Married,Yes,13077,4,No,0.203,Medium
+588,Research & Development,Laboratory Technician,29,Male,Married,Yes,7561,2,Yes,0.3365,Medium
+589,Research & Development,Research Scientist,36,Male,Married,No,5235,11,No,0.1842,Medium
+590,Research & Development,Research Scientist,43,Female,Married,No,17744,5,No,0.0173,Low
+591,Sales,Manager,48,Female,Married,No,12777,9,No,0.0126,Low
+592,Research & Development,Research Scientist,40,Female,Married,Yes,8753,4,Yes,0.5802,High
+593,Research & Development,Laboratory Technician,33,Female,Single,No,11083,12,No,0.1584,Medium
+594,Research & Development,Research Scientist,18,Female,Single,Yes,7487,0,Yes,0.6181,High
+595,Research & Development,Laboratory Technician,38,Male,Married,No,11444,5,No,0.0283,Low
+596,Research & Development,Research Director,37,Female,Single,Yes,13105,1,Yes,0.4049,Medium
+597,Sales,Sales Executive,39,Male,Married,No,10524,14,No,0.0199,Low
+598,Research & Development,Research Director,56,Female,Married,No,13763,3,No,0.0302,Low
+599,Human Resources,Human Resources,48,Female,Divorced,No,7993,7,No,0.0615,Low
+600,Research & Development,Laboratory Technician,44,Female,Single,No,18216,8,No,0.0564,Low
+601,Research & Development,Healthcare Representative,28,Female,Married,Yes,7378,3,Yes,0.2872,Medium
+602,Sales,Sales Executive,32,Female,Married,No,5382,7,No,0.2413,Medium
+603,Sales,Sales Executive,36,Male,Single,No,15908,6,No,0.0069,Low
+604,Sales,Manager,30,Male,Married,No,13145,8,No,0.0084,Low
+605,Human Resources,Human Resources,42,Female,Divorced,No,11311,8,No,0.0414,Low
+606,Sales,Sales Executive,40,Female,Married,No,8882,5,Yes,0.1782,Medium
+607,Sales,Manager,27,Male,Married,Yes,13888,7,No,0.0635,Low
+608,Research & Development,Research Scientist,48,Male,Single,No,14301,8,No,0.0281,Low
+609,Sales,Sales Executive,38,Male,Single,No,8114,2,No,0.1467,Medium
+610,Research & Development,Research Scientist,21,Female,Married,No,4980,1,No,0.4559,High
+611,Research & Development,Laboratory Technician,37,Female,Divorced,No,7692,4,No,0.0615,Low
+612,Sales,Sales Executive,40,Female,Divorced,No,14603,12,No,0.0096,Low
+613,Human Resources,Human Resources,46,Male,Married,No,10306,2,No,0.0241,Low
+614,Human Resources,Human Resources,34,Male,Married,No,6250,4,No,0.0363,Low
+615,Research & Development,Manufacturing Director,44,Male,Married,No,9024,2,No,0.0367,Low
+616,Sales,Sales Executive,39,Male,Single,Yes,8710,6,No,0.6479,High
+617,Sales,Sales Executive,25,Male,Single,No,4288,3,Yes,0.5698,High
+618,Research & Development,Laboratory Technician,24,Male,Married,No,5016,5,No,0.0804,Low
+619,Research & Development,Manufacturing Director,47,Male,Divorced,No,17853,6,No,0.0044,Low
+620,Research & Development,Laboratory Technician,48,Male,Married,No,6858,3,No,0.0187,Low
+621,Sales,Sales Executive,40,Female,Divorced,No,7696,10,No,0.0516,Low
+622,Research & Development,Healthcare Representative,50,Male,Divorced,Yes,5355,7,No,0.3075,Medium
+623,Human Resources,Human Resources,47,Male,Married,No,7573,3,No,0.016,Low
+624,Research & Development,Research Scientist,43,Female,Married,No,11437,7,No,0.0486,Low
+625,Human Resources,Manager,29,Male,Married,No,14781,6,No,0.0227,Low
+626,Research & Development,Laboratory Technician,53,Female,Divorced,Yes,14946,6,No,0.1318,Low
+627,Sales,Sales Executive,42,Male,Married,Yes,17132,0,No,0.036,Low
+628,Research & Development,Laboratory Technician,34,Male,Divorced,No,10265,4,No,0.0744,Low
+629,Research & Development,Research Scientist,31,Male,Single,No,6548,10,No,0.1857,Medium
+630,Sales,Sales Executive,39,Female,Married,No,9702,9,No,0.1105,Low
+631,Sales,Sales Representative,22,Female,Divorced,No,4048,2,Yes,0.2482,Medium
+632,Sales,Sales Executive,43,Male,Married,No,13993,7,No,0.0237,Low
+633,Research & Development,Healthcare Representative,28,Female,Single,No,8494,3,No,0.2469,Medium
+634,Research & Development,Research Director,40,Male,Married,No,13653,4,No,0.0216,Low
+635,Research & Development,Manufacturing Director,32,Male,Married,No,5256,3,No,0.126,Low
+636,Research & Development,Manufacturing Director,35,Male,Married,Yes,8939,7,No,0.1576,Medium
+637,Sales,Sales Representative,30,Male,Married,No,11803,3,No,0.0676,Low
+638,Sales,Manager,36,Male,Single,Yes,12825,2,No,0.2653,Medium
+639,Sales,Sales Executive,54,Male,Married,No,17821,5,No,0.0068,Low
+640,Sales,Sales Executive,49,Male,Married,Yes,7122,6,No,0.1247,Low
+641,Sales,Sales Executive,40,Male,Married,Yes,4714,8,Yes,0.5314,High
+642,Sales,Sales Executive,37,Male,Single,Yes,8322,4,No,0.4455,High
+643,Research & Development,Research Scientist,45,Male,Divorced,Yes,17118,4,No,0.0205,Low
+644,Research & Development,Manufacturing Director,47,Male,Single,No,7430,6,No,0.0451,Low
+645,Research & Development,Research Scientist,30,Male,Divorced,No,4966,4,No,0.0542,Low
+646,Sales,Manager,36,Male,Married,No,12271,2,No,0.0575,Low
+647,Research & Development,Research Scientist,21,Male,Married,No,5390,2,Yes,0.1532,Medium
+648,Research & Development,Research Scientist,47,Male,Single,No,9399,13,No,0.1305,Low
+649,Sales,Sales Executive,56,Male,Married,No,10170,10,No,0.0061,Low
+650,Research & Development,Research Scientist,38,Male,Single,No,9763,6,No,0.0641,Low
+651,Research & Development,Research Scientist,18,Male,Divorced,Yes,5177,0,Yes,0.8337,High
+652,Sales,Sales Executive,42,Male,Married,No,9818,10,No,0.0514,Low
+653,Sales,Sales Executive,29,Male,Divorced,Yes,5459,4,Yes,0.7364,High
+654,Research & Development,Research Scientist,31,Male,Married,Yes,9506,3,No,0.1586,Medium
+655,Sales,Sales Executive,43,Female,Single,No,12856,12,No,0.0591,Low
+656,Research & Development,Laboratory Technician,39,Male,Married,Yes,12505,1,No,0.2373,Medium
+657,Sales,Sales Executive,33,Male,Single,Yes,11169,9,No,0.2885,Medium
+658,Research & Development,Laboratory Technician,31,Female,Married,No,7140,7,No,0.0733,Low
+659,Research & Development,Research Scientist,38,Male,Divorced,Yes,7496,12,Yes,0.247,Medium
+660,Research & Development,Research Scientist,33,Male,Divorced,No,5508,9,Yes,0.1948,Medium
+661,Research & Development,Research Scientist,27,Male,Single,No,6355,5,No,0.2718,Medium
+662,Sales,Sales Representative,34,Female,Single,No,6240,3,No,0.46,High
+663,Research & Development,Research Director,40,Male,Single,No,12946,10,No,0.055,Low
+664,Research & Development,Research Director,35,Male,Single,Yes,14315,8,No,0.2225,Medium
+665,Research & Development,Laboratory Technician,24,Male,Single,No,3231,3,Yes,0.3221,Medium
+666,Sales,Sales Executive,46,Male,Single,No,13992,7,No,0.0683,Low
+667,Sales,Sales Executive,18,Male,Divorced,No,4058,0,No,0.2277,Medium
+668,Human Resources,Human Resources,33,Female,Single,No,10880,5,No,0.161,Medium
+669,Research & Development,Healthcare Representative,31,Male,Married,No,10627,9,No,0.0097,Low
+670,Research & Development,Healthcare Representative,38,Female,Divorced,No,10503,3,No,0.0508,Low
+671,Research & Development,Research Director,42,Female,Married,No,13613,2,No,0.0143,Low
+672,Research & Development,Laboratory Technician,47,Male,Married,Yes,11100,2,No,0.1017,Low
+673,Human Resources,Human Resources,31,Male,Divorced,No,5556,3,No,0.2504,Medium
+674,Sales,Sales Representative,42,Male,Married,No,11934,9,No,0.0089,Low
+675,Research & Development,Laboratory Technician,39,Female,Married,No,11184,6,No,0.0879,Low
+676,Research & Development,Research Director,22,Male,Single,No,13142,2,No,0.1344,Low
+677,Sales,Sales Executive,54,Male,Divorced,Yes,9404,9,No,0.122,Low
+678,Research & Development,Research Director,24,Male,Married,No,12460,1,No,0.0857,Low
+679,Research & Development,Healthcare Representative,41,Male,Single,No,11027,2,No,0.0969,Low
+680,Research & Development,Research Scientist,41,Male,Married,No,12576,4,No,0.0631,Low
+681,Research & Development,Manufacturing Director,39,Male,Married,Yes,15828,12,No,0.0067,Low
+682,Research & Development,Research Scientist,33,Female,Married,No,12254,6,No,0.0374,Low
+683,Research & Development,Healthcare Representative,44,Female,Married,Yes,9695,6,No,0.1512,Medium
+684,Research & Development,Healthcare Representative,23,Female,Divorced,No,4669,2,No,0.1697,Medium
+685,Research & Development,Manufacturing Director,36,Male,Single,No,9685,4,No,0.0171,Low
+686,Research & Development,Healthcare Representative,32,Male,Divorced,No,7399,7,No,0.0825,Low
+687,Research & Development,Research Scientist,31,Male,Divorced,Yes,4617,3,Yes,0.3537,Medium
+688,Human Resources,Human Resources,41,Male,Divorced,Yes,4979,7,Yes,0.332,Medium
+689,Sales,Sales Executive,47,Female,Single,No,13346,6,No,0.1245,Low
+690,Research & Development,Research Scientist,34,Female,Married,No,8026,6,Yes,0.1605,Medium
+691,Research & Development,Laboratory Technician,44,Male,Divorced,Yes,13924,2,No,0.056,Low
+692,Sales,Sales Executive,37,Female,Single,No,5220,5,No,0.3255,Medium
+693,Research & Development,Laboratory Technician,29,Male,Married,Yes,7544,8,No,0.4694,High
+694,Research & Development,Laboratory Technician,35,Female,Married,No,8081,1,No,0.1383,Low
+695,Sales,Manager,34,Male,Married,No,13066,0,No,0.0796,Low
+696,Research & Development,Research Scientist,31,Female,Single,Yes,6005,3,Yes,0.5616,High
+697,Sales,Manager,41,Female,Divorced,No,15218,6,Yes,0.0934,Low
+698,Research & Development,Laboratory Technician,39,Male,Single,No,7951,1,No,0.3103,Medium
+699,Sales,Sales Executive,23,Male,Married,No,5805,3,No,0.0813,Low
+700,Research & Development,Laboratory Technician,22,Male,Married,No,3899,1,No,0.2369,Medium
+701,Research & Development,Laboratory Technician,41,Female,Divorced,No,12401,3,No,0.0668,Low
+702,Research & Development,Research Scientist,30,Male,Married,No,7245,4,No,0.0414,Low
+703,Research & Development,Laboratory Technician,40,Female,Married,No,7324,4,Yes,0.166,Medium
+704,Sales,Sales Executive,44,Female,Single,No,14233,4,No,0.0902,Low
+705,Research & Development,Laboratory Technician,26,Male,Divorced,Yes,6330,2,Yes,0.4471,High
+706,Research & Development,Laboratory Technician,24,Male,Single,No,7743,2,Yes,0.3911,Medium
+707,Sales,Sales Executive,52,Female,Single,No,16197,7,No,0.0172,Low
+708,Sales,Sales Representative,40,Male,Married,Yes,7536,4,No,0.4103,Medium
+709,Research & Development,Research Scientist,33,Male,Divorced,No,6103,4,No,0.1041,Low
+710,Research & Development,Research Director,29,Male,Single,Yes,12553,2,No,0.4339,Medium
+711,Human Resources,Human Resources,32,Male,Single,No,5363,2,No,0.4512,High
+712,Sales,Manager,26,Male,Married,No,13335,4,No,0.0442,Low
+713,Sales,Sales Representative,45,Male,Single,No,12125,17,No,0.0127,Low
+714,Sales,Sales Executive,30,Male,Married,No,8256,7,No,0.0336,Low
+715,Sales,Sales Executive,47,Male,Married,Yes,10325,4,No,0.0613,Low
+716,Research & Development,Research Scientist,33,Female,Single,No,9092,4,No,0.1697,Medium
+717,Research & Development,Healthcare Representative,28,Male,Divorced,No,9588,2,No,0.0411,Low
+718,Research & Development,Manufacturing Director,33,Male,Married,Yes,7235,4,No,0.3411,Medium
+719,Sales,Sales Executive,18,Female,Divorced,No,3148,0,No,0.971,High
+720,Human Resources,Manager,36,Female,Married,No,14039,9,No,0.0224,Low
+721,Research & Development,Research Scientist,35,Male,Single,No,8182,8,No,0.1547,Medium
+722,Research & Development,Laboratory Technician,44,Female,Married,No,10872,4,No,0.1002,Low
+723,Research & Development,Healthcare Representative,20,Male,Married,No,7991,1,No,0.0372,Low
+724,Human Resources,Human Resources,47,Female,Divorced,No,13899,3,No,0.0113,Low
+725,Research & Development,Manufacturing Director,44,Male,Married,No,11468,2,No,0.0351,Low
+726,Research & Development,Healthcare Representative,48,Male,Divorced,No,11170,7,No,0.0494,Low
+727,Research & Development,Research Scientist,37,Female,Married,No,9173,5,No,0.0427,Low
+728,Research & Development,Laboratory Technician,46,Male,Single,No,14517,6,No,0.0167,Low
+729,Research & Development,Research Scientist,24,Male,Married,No,3868,2,Yes,0.101,Low
+730,Research & Development,Manufacturing Director,43,Female,Single,Yes,4714,7,No,0.7792,High
+731,Research & Development,Research Scientist,30,Male,Divorced,Yes,8245,7,No,0.4385,High
+732,Research & Development,Research Director,22,Male,Single,No,11674,1,No,0.3484,Medium
+733,Research & Development,Research Director,27,Male,Married,Yes,11464,3,No,0.4784,High
+734,Research & Development,Research Scientist,37,Female,Divorced,No,8422,5,No,0.0915,Low
+735,Research & Development,Laboratory Technician,30,Female,Single,No,11516,2,No,0.1258,Low
+736,Sales,Sales Executive,40,Male,Married,No,5369,0,No,0.1395,Low
+737,Research & Development,Manufacturing Director,21,Male,Single,No,5244,1,No,0.3017,Medium
+738,Research & Development,Laboratory Technician,18,Male,Single,No,7569,0,No,0.7718,High
+739,Research & Development,Research Scientist,49,Male,Single,No,14942,10,No,0.0551,Low
+740,Research & Development,Research Scientist,45,Male,Married,No,14494,5,No,0.0139,Low
+741,Research & Development,Research Director,28,Male,Married,No,10795,6,No,0.0424,Low
+742,Research & Development,Laboratory Technician,37,Female,Divorced,Yes,7994,2,Yes,0.6174,High
+743,Sales,Manager,46,Female,Single,Yes,14596,16,No,0.1884,Medium
+744,Research & Development,Laboratory Technician,41,Male,Single,No,16541,3,No,0.0639,Low
+745,Research & Development,Research Director,38,Male,Divorced,Yes,13893,5,Yes,0.0897,Low
+746,Research & Development,Research Scientist,47,Female,Married,No,9426,1,No,0.0244,Low
+747,Research & Development,Research Scientist,30,Male,Married,No,5323,5,No,0.0805,Low
+748,Research & Development,Research Director,37,Male,Single,No,15307,6,No,0.0275,Low
+749,Sales,Manager,37,Male,Single,No,14154,6,No,0.045,Low
+750,Sales,Sales Executive,35,Male,Divorced,Yes,11063,12,No,0.2587,Medium
+751,Research & Development,Laboratory Technician,33,Male,Single,No,7762,5,Yes,0.3714,Medium
+752,Research & Development,Laboratory Technician,38,Female,Married,No,8695,3,Yes,0.1214,Low
+753,Research & Development,Laboratory Technician,37,Male,Married,Yes,13566,11,No,0.0676,Low
+754,Research & Development,Research Scientist,28,Male,Married,Yes,4032,5,No,0.7576,High
+755,Sales,Manager,44,Male,Divorced,No,13609,3,No,0.0116,Low
+756,Research & Development,Research Scientist,28,Female,Married,Yes,10858,6,No,0.1206,Low
+757,Research & Development,Manufacturing Director,35,Female,Single,No,11346,1,No,0.0462,Low
+758,Sales,Sales Executive,34,Male,Married,No,6687,7,No,0.0968,Low
+759,Research & Development,Research Scientist,40,Male,Married,Yes,13656,9,No,0.1506,Medium
+760,Research & Development,Manufacturing Director,18,Male,Married,No,6852,0,No,0.2482,Medium
+761,Sales,Sales Executive,45,Male,Single,Yes,14429,13,No,0.1528,Medium
+762,Research & Development,Manufacturing Director,31,Male,Married,No,3981,4,No,0.4444,High
+763,Research & Development,Research Scientist,48,Male,Divorced,No,8244,7,No,0.0388,Low
+764,Research & Development,Research Director,33,Male,Divorced,Yes,13345,3,No,0.1412,Low
+765,Sales,Sales Representative,37,Female,Married,No,8383,5,No,0.2738,Medium
+766,Research & Development,Research Director,54,Female,Divorced,No,16057,4,No,0.0106,Low
+767,Research & Development,Research Scientist,35,Male,Married,No,5522,7,No,0.2531,Medium
+768,Research & Development,Laboratory Technician,48,Female,Married,Yes,14525,10,No,0.1443,Low
+769,Research & Development,Laboratory Technician,37,Female,Married,Yes,8077,2,No,0.3579,Medium
+770,Research & Development,Laboratory Technician,41,Male,Divorced,No,14860,1,No,0.0311,Low
+771,Research & Development,Research Scientist,38,Male,Single,No,11297,4,No,0.0416,Low
+772,Research & Development,Research Scientist,45,Female,Married,No,14730,12,No,0.0113,Low
+773,Research & Development,Laboratory Technician,31,Male,Single,Yes,8092,11,Yes,0.2648,Medium
+774,Sales,Sales Executive,28,Female,Single,Yes,6602,8,No,0.2575,Medium
+775,Research & Development,Laboratory Technician,31,Male,Single,No,4292,8,No,0.676,High
+776,Sales,Sales Executive,38,Female,Single,Yes,4540,6,No,0.7352,High
+777,Research & Development,Research Scientist,35,Male,Divorced,No,9718,6,Yes,0.0364,Low
+778,Research & Development,Manufacturing Director,43,Female,Single,No,5438,5,No,0.267,Medium
+779,Sales,Sales Executive,49,Male,Married,Yes,18442,12,No,0.0143,Low
+780,Sales,Sales Executive,28,Male,Divorced,No,10088,7,No,0.0825,Low
+781,Research & Development,Laboratory Technician,30,Male,Married,Yes,4911,6,Yes,0.7662,High
+782,Sales,Sales Representative,24,Male,Single,No,7476,3,No,0.3323,Medium
+783,Research & Development,Laboratory Technician,55,Male,Single,Yes,14646,5,Yes,0.2197,Medium
+784,Research & Development,Manufacturing Director,40,Male,Married,No,7600,7,No,0.0378,Low
+785,Human Resources,Manager,41,Female,Married,No,13560,11,No,0.0067,Low
+786,Research & Development,Laboratory Technician,25,Male,Single,Yes,3949,3,Yes,0.8651,High
+787,Sales,Manager,37,Male,Divorced,No,12715,7,Yes,0.0187,Low
+788,Research & Development,Healthcare Representative,42,Male,Divorced,No,15010,0,No,0.0261,Low
+789,Sales,Sales Executive,35,Female,Single,No,11342,14,No,0.148,Medium
+790,Research & Development,Laboratory Technician,47,Female,Married,Yes,4944,9,Yes,0.6774,High
+791,Research & Development,Manufacturing Director,58,Male,Married,Yes,15603,6,No,0.0287,Low
+792,Research & Development,Research Director,28,Female,Single,No,12523,5,No,0.1188,Low
+793,Research & Development,Laboratory Technician,28,Female,Married,No,6438,4,Yes,0.5667,High
+794,Research & Development,Research Scientist,29,Male,Single,No,11803,3,No,0.0783,Low
+795,Research & Development,Laboratory Technician,51,Male,Married,No,11850,18,No,0.0192,Low
+796,Research & Development,Research Scientist,46,Male,Married,No,4351,6,No,0.2214,Medium
+797,Research & Development,Healthcare Representative,36,Female,Single,Yes,10001,3,Yes,0.2591,Medium
+798,Research & Development,Laboratory Technician,37,Female,Single,No,11699,15,No,0.3648,Medium
+799,Sales,Sales Representative,30,Male,Single,No,7559,5,No,0.2609,Medium
+800,Sales,Manager,45,Male,Married,No,14991,9,No,0.0052,Low
+801,Sales,Sales Executive,34,Male,Divorced,No,6332,10,No,0.0947,Low
+802,Research & Development,Manufacturing Director,35,Male,Single,No,12350,9,No,0.0391,Low
+803,Sales,Sales Representative,42,Female,Single,No,13534,4,No,0.078,Low
+804,Research & Development,Healthcare Representative,35,Female,Single,No,14057,9,No,0.0788,Low
+805,Research & Development,Healthcare Representative,35,Female,Married,Yes,7323,3,No,0.5639,High
+806,Research & Development,Research Scientist,37,Male,Single,No,11500,4,No,0.0718,Low
+807,Sales,Sales Executive,44,Female,Single,No,13749,7,No,0.0353,Low
+808,Research & Development,Research Scientist,52,Female,Single,No,14293,11,No,0.0467,Low
+809,Research & Development,Healthcare Representative,42,Female,Single,No,13548,4,No,0.1039,Low
+810,Human Resources,Human Resources,44,Female,Married,Yes,7984,5,Yes,0.2693,Medium
+811,Research & Development,Laboratory Technician,35,Male,Divorced,No,10029,5,No,0.1134,Low
+812,Research & Development,Research Scientist,31,Male,Married,No,6051,6,No,0.1026,Low
+813,Human Resources,Human Resources,43,Male,Married,Yes,9371,6,No,0.1003,Low
+814,Research & Development,Manufacturing Director,39,Female,Single,No,10309,9,Yes,0.0908,Low
+815,Research & Development,Research Scientist,24,Male,Married,No,5658,4,No,0.3487,Medium
+816,Sales,Sales Executive,34,Female,Divorced,Yes,8689,4,No,0.2825,Medium
+817,Sales,Manager,36,Male,Married,No,13777,13,No,0.012,Low
+818,Research & Development,Healthcare Representative,32,Female,Married,Yes,4146,8,Yes,0.6229,High
+819,Research & Development,Research Scientist,50,Female,Married,No,16189,24,No,0.0052,Low
+820,Research & Development,Research Scientist,41,Male,Married,No,10827,15,No,0.0227,Low
+821,Research & Development,Research Director,49,Male,Married,No,11575,2,No,0.0223,Low
+822,Research & Development,Manufacturing Director,39,Female,Married,Yes,15487,6,Yes,0.0671,Low
+823,Research & Development,Manufacturing Director,38,Female,Married,No,5581,5,Yes,0.0871,Low
+824,Sales,Sales Executive,29,Male,Married,No,10603,7,No,0.0306,Low
+825,Sales,Sales Executive,37,Male,Married,No,6689,5,No,0.1744,Medium
+826,Research & Development,Research Scientist,37,Female,Married,No,3969,7,No,0.183,Medium
+827,Research & Development,Healthcare Representative,25,Male,Married,Yes,7758,4,No,0.5522,High
+828,Research & Development,Research Scientist,32,Male,Married,No,12403,4,No,0.0337,Low
+829,Sales,Sales Executive,34,Female,Married,Yes,4621,5,Yes,0.4528,High
+830,Research & Development,Healthcare Representative,41,Female,Married,No,8717,6,No,0.0602,Low
+831,Research & Development,Research Director,41,Male,Married,No,12798,7,No,0.0325,Low
+832,Research & Development,Healthcare Representative,32,Female,Married,No,5210,4,No,0.3289,Medium
+833,Research & Development,Laboratory Technician,41,Female,Divorced,No,14953,6,No,0.0109,Low
+834,Sales,Sales Executive,35,Male,Married,No,5389,7,No,0.121,Low
+835,Sales,Sales Executive,18,Male,Married,No,4179,0,No,0.433,Medium
+836,Research & Development,Laboratory Technician,33,Female,Single,No,12176,3,No,0.2068,Medium
+837,Sales,Sales Executive,47,Female,Single,Yes,10761,8,No,0.1705,Medium
+838,Human Resources,Human Resources,22,Male,Married,No,5962,2,No,0.1038,Low
+839,Research & Development,Manufacturing Director,38,Male,Divorced,No,13243,14,No,0.0144,Low
+840,Research & Development,Research Director,51,Male,Single,No,18806,7,No,0.0149,Low
+841,Research & Development,Research Director,30,Female,Divorced,Yes,13386,6,No,0.1724,Medium
+842,Sales,Sales Executive,37,Male,Divorced,No,5731,6,Yes,0.0562,Low
+843,Research & Development,Laboratory Technician,25,Female,Single,No,7968,2,No,0.507,High
+844,Research & Development,Research Scientist,52,Male,Single,Yes,17175,15,No,0.0831,Low
+845,Research & Development,Laboratory Technician,36,Male,Married,No,8208,3,Yes,0.0772,Low
+846,Sales,Sales Executive,37,Male,Divorced,No,10322,4,No,0.0729,Low
+847,Research & Development,Research Scientist,49,Female,Single,Yes,11674,4,No,0.0288,Low
+848,Sales,Sales Representative,43,Male,Married,Yes,11167,1,Yes,0.1393,Low
+849,Research & Development,Laboratory Technician,29,Male,Married,No,4263,7,Yes,0.4402,High
+850,Human Resources,Manager,31,Male,Single,Yes,11899,9,Yes,0.2227,Medium
+851,Research & Development,Research Scientist,41,Male,Single,No,9346,10,No,0.0919,Low
+852,Research & Development,Research Scientist,31,Female,Divorced,No,6076,5,No,0.1381,Low
+853,Sales,Sales Executive,18,Male,Married,No,6364,0,No,0.2213,Medium
+854,Sales,Sales Executive,37,Male,Divorced,No,5970,10,No,0.2323,Medium
+855,Research & Development,Research Scientist,24,Female,Married,Yes,7883,4,Yes,0.4096,Medium
+856,Research & Development,Research Director,52,Male,Single,No,13982,13,Yes,0.0305,Low
+857,Sales,Sales Executive,39,Male,Married,Yes,11295,6,No,0.0753,Low
+858,Sales,Sales Executive,29,Male,Married,No,10772,3,No,0.0309,Low
+859,Research & Development,Manufacturing Director,31,Female,Married,No,5591,7,No,0.3442,Medium
+860,Research & Development,Laboratory Technician,20,Female,Married,No,4689,2,No,0.2461,Medium
+861,Sales,Sales Executive,27,Male,Married,Yes,8233,5,No,0.1339,Low
+862,Sales,Sales Executive,46,Male,Divorced,No,12646,8,No,0.0111,Low
+863,Sales,Sales Representative,57,Male,Married,Yes,15828,3,No,0.0623,Low
+864,Research & Development,Research Scientist,44,Male,Single,Yes,7523,8,No,0.1033,Low
+865,Research & Development,Laboratory Technician,36,Male,Single,No,5205,5,Yes,0.4592,High
+866,Sales,Sales Representative,33,Male,Married,No,6890,3,No,0.1953,Medium
+867,Sales,Manager,28,Male,Divorced,No,14418,1,No,0.0177,Low
+868,Sales,Sales Executive,56,Male,Divorced,No,15132,2,No,0.0039,Low
+869,Research & Development,Laboratory Technician,35,Male,Divorced,No,8706,11,No,0.0918,Low
+870,Research & Development,Research Scientist,56,Female,Divorced,Yes,11139,5,No,0.1888,Medium
+871,Sales,Sales Executive,50,Male,Single,No,18333,8,No,0.0168,Low
+872,Research & Development,Research Scientist,21,Female,Divorced,Yes,6070,2,No,0.4547,High
+873,Human Resources,Human Resources,31,Male,Married,No,11672,7,No,0.0165,Low
+874,Research & Development,Research Scientist,31,Male,Married,No,8621,3,No,0.0877,Low
+875,Sales,Sales Representative,36,Male,Single,No,10856,6,No,0.1915,Medium
+876,Sales,Sales Executive,36,Female,Married,No,11950,4,No,0.0525,Low
+877,Research & Development,Healthcare Representative,60,Female,Single,No,17734,12,No,0.0069,Low
+878,Research & Development,Healthcare Representative,27,Male,Married,Yes,4988,4,Yes,0.6156,High
+879,Research & Development,Research Scientist,39,Male,Married,No,10944,6,No,0.0468,Low
+880,Research & Development,Research Scientist,43,Male,Divorced,No,9770,2,No,0.0468,Low
+881,Research & Development,Research Scientist,37,Male,Married,No,12578,12,No,0.0383,Low
+882,Research & Development,Healthcare Representative,38,Male,Married,Yes,13006,5,Yes,0.0958,Low
+883,Sales,Sales Executive,28,Female,Single,No,7793,3,No,0.155,Medium
+884,Research & Development,Laboratory Technician,38,Female,Divorced,No,5746,1,No,0.1901,Medium
+885,Research & Development,Laboratory Technician,42,Female,Divorced,No,14298,2,No,0.0324,Low
+886,Research & Development,Healthcare Representative,40,Male,Married,No,10250,6,No,0.0411,Low
+887,Research & Development,Laboratory Technician,42,Male,Divorced,No,12775,12,No,0.0258,Low
+888,Research & Development,Laboratory Technician,50,Male,Single,No,12270,8,No,0.0977,Low
+889,Research & Development,Research Director,45,Female,Divorced,Yes,14428,2,No,0.0873,Low
+890,Sales,Sales Executive,38,Male,Married,No,12483,6,No,0.0117,Low
+891,Research & Development,Healthcare Representative,26,Male,Married,No,7536,6,No,0.1164,Low
+892,Human Resources,Human Resources,32,Male,Single,No,5620,5,No,0.1954,Medium
+893,Research & Development,Laboratory Technician,35,Male,Single,No,4572,8,Yes,0.5261,High
+894,Research & Development,Research Director,39,Male,Married,Yes,13975,5,No,0.0697,Low
+895,Sales,Sales Representative,33,Male,Single,No,6780,8,Yes,0.075,Low
+896,Sales,Sales Representative,29,Female,Single,No,11393,3,No,0.1088,Low
+897,Research & Development,Research Scientist,26,Female,Married,No,5448,0,Yes,0.2746,Medium
+898,Research & Development,Laboratory Technician,22,Female,Single,Yes,4731,2,Yes,0.937,High
+899,Research & Development,Laboratory Technician,35,Female,Married,No,8030,4,No,0.1525,Medium
+900,Research & Development,Laboratory Technician,24,Male,Divorced,No,8265,2,No,0.1314,Low
+901,Research & Development,Laboratory Technician,28,Male,Single,No,6918,4,No,0.4092,Medium
+902,Research & Development,Laboratory Technician,33,Male,Single,No,5434,4,No,0.2365,Medium
+903,Research & Development,Laboratory Technician,25,Male,Divorced,No,5790,4,Yes,0.6873,High
+904,Research & Development,Research Scientist,40,Female,Single,No,6516,3,Yes,0.2514,Medium
+905,Human Resources,Human Resources,44,Female,Married,Yes,6136,6,Yes,0.1941,Medium
+906,Sales,Sales Executive,32,Male,Single,No,6973,2,No,0.1702,Medium
+907,Research & Development,Research Director,33,Male,Divorced,No,13394,10,No,0.0274,Low
+908,Research & Development,Manufacturing Director,42,Male,Married,No,15863,7,No,0.0627,Low
+909,Research & Development,Research Scientist,31,Male,Single,No,9318,7,No,0.3174,Medium
+910,Research & Development,Manufacturing Director,30,Male,Married,No,6629,2,No,0.1794,Medium
+911,Sales,Sales Representative,48,Female,Divorced,Yes,10135,17,No,0.1687,Medium
+912,Sales,Sales Executive,45,Male,Single,No,8960,3,No,0.1368,Low
+913,Sales,Sales Executive,42,Female,Divorced,No,10168,5,No,0.1269,Low
+914,Human Resources,Human Resources,45,Male,Single,No,15736,2,No,0.0457,Low
+915,Human Resources,Human Resources,19,Male,Married,No,5363,1,No,0.1919,Medium
+916,Human Resources,Human Resources,49,Male,Single,No,10188,8,No,0.0837,Low
+917,Research & Development,Research Director,41,Male,Divorced,Yes,12837,8,No,0.2116,Medium
+918,Research & Development,Research Scientist,46,Male,Married,Yes,8412,3,No,0.3394,Medium
+919,Research & Development,Healthcare Representative,40,Male,Married,No,8932,1,No,0.0802,Low
+920,Research & Development,Research Scientist,37,Male,Single,No,12606,5,No,0.0367,Low
+921,Research & Development,Manufacturing Director,35,Male,Single,No,11713,4,No,0.0715,Low
+922,Sales,Sales Representative,40,Male,Married,No,5382,1,No,0.0824,Low
+923,Research & Development,Laboratory Technician,34,Male,Married,Yes,3065,5,Yes,0.6479,High
+924,Research & Development,Research Scientist,45,Female,Married,No,9282,6,No,0.0606,Low
+925,Research & Development,Manufacturing Director,23,Female,Single,No,6484,4,No,0.1855,Medium
+926,Research & Development,Research Director,32,Male,Single,No,14700,1,No,0.0378,Low
+927,Research & Development,Research Scientist,55,Female,Single,No,17867,2,No,0.1036,Low
+928,Sales,Sales Executive,31,Male,Divorced,Yes,4719,3,No,0.5909,High
+929,Research & Development,Research Scientist,35,Female,Married,Yes,10607,12,No,0.4749,High
+930,Sales,Sales Executive,29,Male,Single,Yes,6990,5,No,0.3744,Medium
+931,Research & Development,Manufacturing Director,40,Female,Married,No,7295,8,No,0.0807,Low
+932,Research & Development,Healthcare Representative,30,Male,Married,Yes,6727,4,Yes,0.7099,High
+933,Research & Development,Healthcare Representative,35,Female,Single,No,6278,7,No,0.3879,Medium
+934,Sales,Manager,45,Female,Single,No,13472,7,No,0.0223,Low
+935,Sales,Sales Representative,31,Male,Divorced,No,6786,5,Yes,0.2268,Medium
+936,Research & Development,Research Scientist,44,Male,Married,No,18465,8,No,0.0076,Low
+937,Sales,Sales Executive,44,Female,Married,No,12395,1,No,0.1037,Low
+938,Research & Development,Research Scientist,46,Male,Married,No,10826,1,No,0.0516,Low
+939,Sales,Sales Executive,38,Female,Single,Yes,12829,4,No,0.3351,Medium
+940,Research & Development,Research Director,60,Male,Married,No,16333,11,No,0.0054,Low
+941,Research & Development,Manufacturing Director,46,Male,Divorced,No,5588,4,No,0.1783,Medium
+942,Sales,Manager,40,Female,Divorced,No,14758,10,No,0.022,Low
+943,Research & Development,Laboratory Technician,29,Male,Single,No,8564,4,No,0.1709,Medium
+944,Research & Development,Laboratory Technician,36,Male,Married,Yes,10251,8,No,0.2312,Medium
+945,Research & Development,Laboratory Technician,50,Male,Married,No,8018,4,No,0.0828,Low
+946,Research & Development,Research Scientist,52,Female,Single,Yes,7092,3,Yes,0.2147,Medium
+947,Sales,Sales Executive,50,Male,Single,No,9796,2,No,0.2324,Medium
+948,Sales,Sales Executive,44,Male,Divorced,No,10201,9,Yes,0.0158,Low
+949,Sales,Sales Executive,26,Male,Single,Yes,8075,1,No,0.5471,High
+950,Research & Development,Research Director,41,Male,Married,No,13391,1,No,0.0265,Low
+951,Research & Development,Research Scientist,26,Male,Married,No,4320,4,Yes,0.3046,Medium
+952,Research & Development,Research Scientist,24,Male,Married,No,7906,3,No,0.1617,Medium
+953,Research & Development,Healthcare Representative,39,Male,Divorced,Yes,12465,3,No,0.2321,Medium
+954,Research & Development,Research Scientist,42,Female,Divorced,No,7610,7,No,0.0333,Low
+955,Sales,Manager,45,Female,Divorced,No,13411,14,No,0.012,Low
+956,Sales,Sales Representative,41,Female,Divorced,Yes,8210,0,No,0.1883,Medium
+957,Sales,Sales Executive,42,Female,Married,No,13976,8,No,0.0434,Low
+958,Research & Development,Manufacturing Director,28,Male,Single,Yes,4426,4,Yes,0.6472,High
+959,Research & Development,Manufacturing Director,36,Female,Single,No,12226,9,No,0.03,Low
+960,Research & Development,Healthcare Representative,23,Male,Married,No,5424,2,Yes,0.1001,Low
+961,Research & Development,Healthcare Representative,19,Female,Single,No,6415,0,No,0.245,Medium
+962,Research & Development,Manufacturing Director,44,Female,Single,No,13716,5,No,0.0196,Low
+963,Research & Development,Manufacturing Director,30,Male,Divorced,No,7176,1,No,0.0642,Low
+964,Research & Development,Laboratory Technician,45,Female,Married,No,12663,12,No,0.0246,Low
+965,Human Resources,Human Resources,47,Male,Divorced,No,11190,2,No,0.0178,Low
+966,Research & Development,Research Director,31,Female,Divorced,Yes,12800,4,No,0.2315,Medium
+967,Human Resources,Human Resources,42,Male,Divorced,No,11278,7,No,0.0315,Low
+968,Research & Development,Manufacturing Director,31,Male,Married,No,4406,4,No,0.144,Low
+969,Research & Development,Laboratory Technician,20,Female,Married,Yes,8130,1,Yes,0.427,Medium
+970,Research & Development,Healthcare Representative,38,Male,Single,No,11875,1,No,0.0276,Low
+971,Research & Development,Research Director,33,Male,Married,Yes,14822,6,Yes,0.0888,Low
+972,Research & Development,Research Scientist,33,Male,Married,No,14481,1,No,0.0356,Low
+973,Research & Development,Research Scientist,55,Male,Single,No,18080,13,No,0.0024,Low
+974,Sales,Sales Executive,23,Male,Married,No,4881,2,No,0.2722,Medium
+975,Research & Development,Laboratory Technician,40,Male,Married,No,13084,6,No,0.0559,Low
+976,Research & Development,Manufacturing Director,28,Male,Divorced,No,7239,6,Yes,0.1913,Medium
+977,Research & Development,Research Scientist,45,Male,Married,No,12756,7,No,0.0126,Low
+978,Research & Development,Laboratory Technician,40,Female,Divorced,No,4416,5,Yes,0.5322,High
+979,Research & Development,Manufacturing Director,40,Female,Married,No,11049,5,No,0.0284,Low
+980,Research & Development,Manufacturing Director,28,Male,Married,Yes,6622,4,No,0.1566,Medium
+981,Human Resources,Human Resources,30,Male,Married,Yes,5331,4,Yes,0.4348,Medium
+982,Sales,Sales Representative,45,Female,Married,Yes,9109,9,No,0.1853,Medium
+983,Sales,Sales Executive,53,Male,Married,No,15924,4,No,0.0078,Low
+984,Research & Development,Healthcare Representative,41,Female,Divorced,No,4890,1,No,0.251,Medium
+985,Research & Development,Manufacturing Director,29,Female,Divorced,No,3743,7,No,0.1111,Low
+986,Sales,Sales Executive,40,Female,Married,No,14922,6,No,0.016,Low
+987,Research & Development,Manufacturing Director,59,Male,Married,Yes,10317,5,No,0.0355,Low
+988,Research & Development,Research Scientist,38,Male,Single,No,9840,6,No,0.0764,Low
+989,Research & Development,Research Scientist,50,Female,Single,No,12353,2,No,0.0258,Low
+990,Sales,Sales Executive,30,Male,Married,No,8806,3,No,0.1294,Low
+991,Research & Development,Research Director,37,Male,Married,Yes,13357,10,No,0.0224,Low
+992,Sales,Sales Representative,43,Male,Married,No,17423,1,No,0.0135,Low
+993,Sales,Sales Executive,41,Female,Single,No,9324,11,Yes,0.0751,Low
+994,Research & Development,Manufacturing Director,30,Male,Married,No,5416,9,No,0.1194,Low
+995,Sales,Sales Executive,30,Male,Single,No,7315,8,No,0.1044,Low
+996,Research & Development,Healthcare Representative,46,Female,Married,No,9078,8,No,0.0652,Low
+997,Research & Development,Healthcare Representative,48,Male,Married,No,12442,3,No,0.0032,Low
+998,Research & Development,Manufacturing Director,51,Female,Single,No,12605,3,Yes,0.0684,Low
+999,Human Resources,Human Resources,53,Female,Married,No,17551,4,No,0.0055,Low
+1000,Research & Development,Laboratory Technician,38,Female,Divorced,No,12808,2,No,0.0193,Low
+1001,Research & Development,Laboratory Technician,34,Female,Single,No,6411,3,No,0.4221,Medium
+1002,Research & Development,Healthcare Representative,49,Male,Divorced,Yes,14759,6,No,0.1572,Medium
+1003,Research & Development,Healthcare Representative,43,Female,Single,No,7956,4,No,0.0531,Low
+1004,Research & Development,Laboratory Technician,28,Male,Married,No,7675,6,No,0.1005,Low
+1005,Research & Development,Laboratory Technician,28,Female,Married,No,7139,4,No,0.1599,Medium
+1006,Research & Development,Research Scientist,41,Male,Single,No,9460,7,No,0.0986,Low
+1007,Sales,Sales Executive,35,Female,Single,Yes,9804,8,Yes,0.6083,High
+1008,Research & Development,Research Scientist,37,Male,Married,No,7766,1,No,0.04,Low
+1009,Sales,Sales Executive,47,Male,Married,Yes,8454,12,No,0.0812,Low
+1010,Research & Development,Research Director,44,Male,Married,No,15312,1,No,0.0043,Low
+1011,Sales,Sales Executive,49,Male,Married,No,12209,4,No,0.0074,Low
+1012,Research & Development,Research Scientist,20,Male,Married,No,3413,1,No,0.137,Low
+1013,Research & Development,Research Scientist,39,Female,Single,No,6826,1,No,0.1895,Medium
+1014,Human Resources,Human Resources,43,Male,Divorced,No,15614,7,No,0.0096,Low
+1015,Research & Development,Healthcare Representative,23,Female,Married,No,3923,2,Yes,0.2401,Medium
+1016,Research & Development,Laboratory Technician,31,Female,Married,Yes,8721,11,Yes,0.3556,Medium
+1017,Sales,Sales Representative,29,Male,Married,No,5095,4,No,0.5582,High
+1018,Sales,Sales Representative,37,Female,Married,No,9580,3,No,0.3012,Medium
+1019,Research & Development,Research Scientist,52,Male,Single,No,18432,4,No,0.0246,Low
+1020,Research & Development,Manufacturing Director,55,Male,Married,Yes,14066,1,No,0.0098,Low
+1021,Sales,Manager,30,Male,Divorced,No,14897,4,No,0.0169,Low
+1022,Sales,Sales Executive,42,Female,Divorced,No,9435,6,No,0.1031,Low
+1023,Human Resources,Human Resources,42,Male,Single,No,16579,8,No,0.0033,Low
+1024,Research & Development,Research Director,40,Male,Divorced,Yes,13395,10,No,0.0915,Low
+1025,Sales,Manager,41,Male,Single,No,14267,7,No,0.0419,Low
+1026,Research & Development,Laboratory Technician,40,Female,Divorced,No,9378,3,No,0.0672,Low
+1027,Sales,Sales Executive,52,Female,Married,No,12929,2,No,0.0112,Low
+1028,Research & Development,Research Scientist,47,Male,Divorced,No,7625,10,No,0.0628,Low
+1029,Sales,Sales Representative,27,Male,Married,No,8626,1,No,0.3161,Medium
+1030,Research & Development,Laboratory Technician,44,Female,Married,Yes,14498,16,No,0.0887,Low
+1031,Research & Development,Research Scientist,45,Female,Divorced,No,12266,3,No,0.0631,Low
+1032,Sales,Sales Representative,40,Male,Married,No,6980,13,No,0.1184,Low
+1033,Research & Development,Research Director,47,Female,Married,No,15334,4,No,0.0115,Low
+1034,Sales,Sales Representative,39,Male,Married,No,11098,9,No,0.0209,Low
+1035,Research & Development,Research Scientist,39,Male,Married,No,12703,2,No,0.0545,Low
+1036,Research & Development,Research Scientist,38,Male,Married,No,11253,6,No,0.0635,Low
+1037,Research & Development,Research Director,19,Female,Married,No,13018,1,No,0.0351,Low
+1038,Research & Development,Research Director,36,Female,Single,Yes,13875,7,Yes,0.5938,High
+1039,Research & Development,Laboratory Technician,31,Male,Divorced,No,3763,2,No,0.3456,Medium
+1040,Research & Development,Manufacturing Director,26,Female,Married,Yes,6947,2,No,0.7485,High
+1041,Research & Development,Laboratory Technician,50,Male,Divorced,No,15484,4,No,0.015,Low
+1042,Sales,Sales Executive,42,Male,Single,No,13468,5,No,0.1463,Medium
+1043,Sales,Sales Executive,37,Female,Single,Yes,7854,8,Yes,0.4495,High
+1044,Sales,Sales Executive,32,Male,Single,No,5844,8,No,0.2126,Medium
+1045,Research & Development,Research Scientist,40,Female,Divorced,Yes,7283,7,No,0.133,Low
+1046,Research & Development,Healthcare Representative,46,Female,Married,No,14870,11,No,0.025,Low
+1047,Research & Development,Research Scientist,30,Female,Single,No,9342,6,No,0.1859,Medium
+1048,Sales,Sales Executive,37,Male,Divorced,No,10567,7,No,0.0367,Low
+1049,Sales,Sales Executive,45,Female,Single,No,7788,2,No,0.1664,Medium
+1050,Research & Development,Research Scientist,20,Male,Married,No,3884,1,Yes,0.2972,Medium
+1051,Sales,Sales Executive,36,Male,Single,No,6821,6,No,0.0847,Low
+1052,Research & Development,Laboratory Technician,33,Male,Divorced,No,8263,7,No,0.0718,Low
+1053,Research & Development,Laboratory Technician,36,Female,Married,Yes,11087,10,No,0.2564,Medium
+1054,Research & Development,Manufacturing Director,32,Female,Single,No,6040,5,Yes,0.6777,High
+1055,Research & Development,Research Director,38,Male,Divorced,No,13143,12,No,0.0843,Low
+1056,Sales,Sales Executive,54,Male,Single,No,12305,6,No,0.0197,Low
+1057,Sales,Manager,34,Male,Married,No,13765,6,No,0.0051,Low
+1058,Research & Development,Research Director,40,Female,Single,No,11561,8,No,0.0604,Low
+1059,Research & Development,Healthcare Representative,55,Female,Single,No,11536,15,No,0.0182,Low
+1060,Sales,Sales Executive,32,Male,Married,Yes,11320,4,No,0.1911,Medium
+1061,Human Resources,Human Resources,53,Female,Single,No,18245,7,No,0.0051,Low
+1062,Research & Development,Manufacturing Director,37,Female,Married,Yes,7260,4,No,0.3316,Medium
+1063,Research & Development,Manufacturing Director,53,Female,Divorced,No,15522,6,No,0.0067,Low
+1064,Research & Development,Research Scientist,44,Male,Divorced,No,10003,3,No,0.0552,Low
+1065,Research & Development,Research Director,40,Male,Divorced,No,13053,8,Yes,0.0207,Low
+1066,Human Resources,Human Resources,36,Male,Single,No,14343,6,No,0.0175,Low
+1067,Research & Development,Healthcare Representative,31,Female,Married,No,5945,10,No,0.2713,Medium
+1068,Sales,Sales Executive,38,Male,Single,No,8526,12,Yes,0.3147,Medium
+1069,Research & Development,Research Scientist,45,Female,Married,Yes,12273,11,No,0.0461,Low
+1070,Research & Development,Laboratory Technician,37,Female,Single,Yes,13776,4,No,0.3567,Medium
+1071,Sales,Sales Executive,34,Male,Married,Yes,6237,7,No,0.2038,Medium
+1072,Research & Development,Laboratory Technician,35,Male,Single,No,6912,11,Yes,0.2537,Medium
+1073,Research & Development,Laboratory Technician,46,Male,Single,Yes,10088,3,No,0.555,High
+1074,Sales,Sales Executive,48,Female,Married,No,9414,6,No,0.0219,Low
+1075,Sales,Sales Executive,31,Male,Married,No,7761,3,No,0.2454,Medium
+1076,Research & Development,Laboratory Technician,31,Male,Married,No,5253,4,No,0.377,Medium
+1077,Research & Development,Research Director,40,Male,Married,No,12224,7,No,0.017,Low
+1078,Research & Development,Research Scientist,51,Male,Married,Yes,13861,9,No,0.0369,Low
+1079,Research & Development,Laboratory Technician,47,Male,Divorced,No,16239,9,No,0.0103,Low
+1080,Research & Development,Research Scientist,26,Male,Divorced,Yes,6228,3,Yes,0.458,High
+1081,Research & Development,Laboratory Technician,35,Female,Divorced,No,10935,12,No,0.1106,Low
+1082,Sales,Sales Executive,29,Male,Married,No,11156,5,No,0.011,Low
+1083,Sales,Sales Executive,35,Male,Married,No,7909,4,No,0.0673,Low
+1084,Sales,Manager,51,Female,Single,No,11760,13,No,0.0532,Low
+1085,Human Resources,Human Resources,24,Male,Single,Yes,3734,4,No,0.7128,High
+1086,Sales,Sales Representative,22,Male,Single,No,6469,3,Yes,0.2396,Medium
+1087,Sales,Sales Executive,30,Male,Divorced,No,9794,8,No,0.1356,Low
+1088,Sales,Sales Executive,40,Male,Single,Yes,11196,2,No,0.1782,Medium
+1089,Research & Development,Laboratory Technician,43,Female,Single,No,9340,9,No,0.3371,Medium
+1090,Research & Development,Research Scientist,41,Female,Divorced,Yes,9904,6,Yes,0.2316,Medium
+1091,Research & Development,Manufacturing Director,48,Female,Married,Yes,14580,10,No,0.1787,Medium
+1092,Research & Development,Manufacturing Director,21,Female,Divorced,No,7216,2,No,0.4773,High
+1093,Research & Development,Healthcare Representative,48,Female,Single,Yes,17244,22,No,0.1519,Medium
+1094,Research & Development,Laboratory Technician,34,Male,Married,No,4685,5,No,0.2381,Medium
+1095,Research & Development,Manufacturing Director,44,Female,Divorced,Yes,4914,4,No,0.5511,High
+1096,Research & Development,Laboratory Technician,25,Female,Divorced,No,5531,4,No,0.4399,High
+1097,Research & Development,Research Scientist,37,Female,Single,No,10707,6,No,0.1749,Medium
+1098,Sales,Sales Executive,39,Male,Married,No,13538,17,No,0.0125,Low
+1099,Sales,Sales Representative,47,Female,Married,No,11025,7,No,0.1038,Low
+1100,Research & Development,Research Director,23,Male,Single,No,13906,3,No,0.0694,Low
+1101,Research & Development,Research Scientist,37,Female,Married,No,4556,8,Yes,0.3049,Medium
+1102,Research & Development,Laboratory Technician,27,Male,Married,Yes,8503,7,No,0.527,High
+1103,Sales,Sales Representative,42,Female,Married,No,5139,3,No,0.4012,Medium
+1104,Sales,Sales Representative,44,Male,Married,No,5786,2,Yes,0.1368,Low
+1105,Research & Development,Laboratory Technician,49,Male,Single,Yes,6140,2,No,0.6064,High
+1106,Sales,Sales Executive,32,Male,Single,No,5565,6,Yes,0.0693,Low
+1107,Research & Development,Manufacturing Director,45,Male,Married,No,19437,6,No,0.0039,Low
+1108,Research & Development,Healthcare Representative,49,Male,Single,Yes,16225,3,No,0.0837,Low
+1109,Human Resources,Human Resources,22,Female,Married,No,6040,2,No,0.2695,Medium
+1110,Research & Development,Research Director,43,Female,Married,No,14458,2,No,0.0392,Low
+1111,Research & Development,Research Scientist,46,Female,Single,No,7197,9,No,0.0484,Low
+1112,Research & Development,Healthcare Representative,35,Male,Single,Yes,7007,5,Yes,0.5801,High
+1113,Research & Development,Research Scientist,26,Male,Married,No,9083,3,No,0.1415,Low
+1114,Sales,Sales Executive,45,Female,Single,No,4898,6,No,0.5495,High
+1115,Human Resources,Human Resources,26,Female,Married,Yes,7342,5,No,0.6451,High
+1116,Research & Development,Laboratory Technician,35,Male,Single,No,11675,8,No,0.1041,Low
+1117,Research & Development,Laboratory Technician,37,Male,Married,Yes,6360,5,No,0.6832,High
+1118,Sales,Sales Executive,43,Male,Single,Yes,9862,6,No,0.1125,Low
+1119,Research & Development,Laboratory Technician,31,Male,Single,Yes,4789,5,No,0.7423,High
+1120,Sales,Sales Executive,31,Female,Married,No,5248,2,Yes,0.4723,High
+1121,Sales,Sales Representative,38,Male,Single,Yes,7862,5,No,0.6672,High
+1122,Research & Development,Research Director,46,Female,Divorced,No,14989,1,No,0.0231,Low
+1123,Sales,Sales Representative,58,Male,Married,No,11572,5,No,0.0316,Low
+1124,Research & Development,Research Scientist,23,Male,Single,Yes,5447,3,No,0.5604,High
+1125,Research & Development,Research Scientist,40,Male,Divorced,No,13468,10,No,0.0271,Low
+1126,Research & Development,Research Director,27,Male,Married,Yes,12063,1,No,0.2573,Medium
+1127,Research & Development,Research Scientist,46,Male,Divorced,No,11327,7,No,0.0391,Low
+1128,Sales,Sales Executive,29,Male,Married,No,4314,4,No,0.25,Medium
+1129,Sales,Manager,31,Male,Single,No,13381,4,No,0.0199,Low
+1130,Human Resources,Manager,32,Female,Divorced,No,13457,2,No,0.0223,Low
+1131,Human Resources,Human Resources,36,Female,Divorced,No,10933,5,No,0.0503,Low
+1132,Research & Development,Manufacturing Director,40,Male,Single,Yes,18606,9,No,0.0564,Low
+1133,Research & Development,Laboratory Technician,41,Female,Single,No,10328,4,No,0.2086,Medium
+1134,Sales,Sales Representative,37,Male,Married,No,8013,7,No,0.0499,Low
+1135,Human Resources,Human Resources,25,Male,Married,No,8335,4,No,0.1461,Low
+1136,Research & Development,Research Scientist,44,Male,Divorced,No,9193,6,No,0.0367,Low
+1137,Research & Development,Manufacturing Director,37,Female,Married,No,9990,2,No,0.0546,Low
+1138,Research & Development,Research Scientist,47,Female,Divorced,No,11376,3,No,0.0952,Low
+1139,Research & Development,Manufacturing Director,31,Female,Married,No,6286,6,No,0.2467,Medium
+1140,Sales,Sales Executive,23,Male,Married,Yes,4471,3,Yes,0.766,High
+1141,Research & Development,Research Director,37,Female,Married,Yes,13966,5,No,0.1776,Medium
+1142,Sales,Sales Representative,49,Female,Single,No,14764,5,No,0.0727,Low
+1143,Sales,Sales Executive,38,Female,Married,No,15312,10,No,0.0079,Low
+1144,Sales,Sales Representative,35,Female,Married,No,9038,5,No,0.0746,Low
+1145,Research & Development,Research Scientist,29,Male,Divorced,No,7214,6,No,0.1202,Low
+1146,Research & Development,Laboratory Technician,53,Female,Divorced,No,12271,7,No,0.0526,Low
+1147,Sales,Sales Executive,28,Male,Single,No,2774,4,No,0.3679,Medium
+1148,Sales,Manager,30,Female,Married,No,13313,3,No,0.0419,Low
+1149,Research & Development,Healthcare Representative,42,Male,Married,No,9254,6,No,0.0055,Low
+1150,Sales,Manager,20,Male,Single,No,12171,1,No,0.1484,Medium
+1151,Research & Development,Research Director,48,Male,Married,Yes,13473,7,No,0.0865,Low
+1152,Sales,Manager,43,Male,Married,No,15853,9,No,0.0043,Low
+1153,Research & Development,Research Scientist,45,Male,Divorced,Yes,16351,9,No,0.0385,Low
+1154,Research & Development,Research Director,42,Male,Married,Yes,13957,18,No,0.0366,Low
+1155,Research & Development,Manufacturing Director,36,Female,Divorced,No,4995,3,No,0.33,Medium
+1156,Research & Development,Laboratory Technician,27,Male,Married,Yes,4676,6,Yes,0.5333,High
+1157,Research & Development,Laboratory Technician,36,Female,Married,Yes,8236,5,No,0.5785,High
+1158,Research & Development,Laboratory Technician,28,Male,Married,Yes,7505,4,Yes,0.7063,High
+1159,Research & Development,Research Scientist,41,Male,Divorced,No,12587,10,No,0.0271,Low
+1160,Sales,Sales Executive,44,Female,Single,No,13595,1,No,0.0861,Low
+1161,Research & Development,Research Scientist,50,Female,Single,Yes,14980,4,No,0.077,Low
+1162,Sales,Sales Executive,40,Male,Married,No,7961,5,Yes,0.1721,Medium
+1163,Sales,Manager,45,Female,Divorced,Yes,12969,2,No,0.1531,Medium
+1164,Research & Development,Manufacturing Director,34,Male,Single,No,12326,6,No,0.0334,Low
+1165,Research & Development,Laboratory Technician,33,Male,Single,Yes,6436,4,No,0.2878,Medium
+1166,Sales,Sales Executive,41,Female,Single,No,13224,19,No,0.0367,Low
+1167,Sales,Sales Executive,34,Female,Single,No,11245,7,No,0.1019,Low
+1168,Research & Development,Research Scientist,39,Female,Single,No,15009,4,No,0.0228,Low
+1169,Sales,Sales Representative,27,Male,Married,No,9022,3,No,0.0477,Low
+1170,Research & Development,Research Scientist,29,Male,Divorced,No,4666,4,No,0.1971,Medium
+1171,Research & Development,Manufacturing Director,43,Male,Married,No,10210,15,No,0.02,Low
+1172,Sales,Sales Representative,45,Male,Divorced,No,11472,5,No,0.0224,Low
+1173,Research & Development,Manufacturing Director,28,Male,Married,No,8998,6,No,0.04,Low
+1174,Sales,Manager,43,Female,Married,No,13098,10,No,0.081,Low
+1175,Research & Development,Research Scientist,32,Female,Married,Yes,5207,5,No,0.4963,High
+1176,Sales,Manager,37,Female,Single,Yes,14630,8,No,0.0598,Low
+1177,Research & Development,Healthcare Representative,50,Female,Married,Yes,11942,8,Yes,0.0477,Low
+1178,Research & Development,Healthcare Representative,44,Male,Divorced,No,10666,7,No,0.0141,Low
+1179,Research & Development,Manufacturing Director,44,Male,Single,No,17143,1,No,0.0319,Low
+1180,Research & Development,Healthcare Representative,54,Female,Married,Yes,14195,2,No,0.0622,Low
+1181,Sales,Manager,31,Male,Single,No,13788,7,No,0.0267,Low
+1182,Research & Development,Laboratory Technician,28,Male,Divorced,No,8224,3,No,0.1084,Low
+1183,Research & Development,Healthcare Representative,31,Male,Divorced,No,9400,6,No,0.0278,Low
+1184,Research & Development,Healthcare Representative,35,Female,Married,No,10878,2,No,0.0164,Low
+1185,Research & Development,Laboratory Technician,18,Female,Divorced,No,7294,0,No,0.3002,Medium
+1186,Sales,Manager,35,Male,Married,Yes,13450,3,No,0.1161,Low
+1187,Research & Development,Laboratory Technician,32,Male,Single,No,8688,3,No,0.0956,Low
+1188,Human Resources,Human Resources,44,Female,Divorced,Yes,11330,2,No,0.092,Low
+1189,Research & Development,Research Scientist,40,Female,Married,Yes,10897,9,No,0.2513,Medium
+1190,Sales,Sales Executive,32,Male,Married,No,8600,4,No,0.025,Low
+1191,Research & Development,Healthcare Representative,42,Female,Single,No,7514,10,No,0.144,Low
+1192,Research & Development,Laboratory Technician,44,Female,Married,No,6842,4,No,0.0393,Low
+1193,Sales,Sales Executive,30,Female,Married,Yes,7844,2,Yes,0.4479,High
+1194,Human Resources,Human Resources,33,Male,Married,No,8147,5,No,0.2119,Medium
+1195,Sales,Sales Executive,18,Male,Single,No,4061,0,Yes,0.5306,High
+1196,Research & Development,Healthcare Representative,27,Female,Married,No,8028,1,No,0.0763,Low
+1197,Research & Development,Research Director,30,Female,Single,No,11726,7,Yes,0.1542,Medium
+1198,Sales,Sales Executive,38,Male,Divorced,No,13098,8,No,0.0085,Low
+1199,Research & Development,Manufacturing Director,28,Male,Single,No,8453,7,No,0.1376,Low
+1200,Sales,Sales Executive,32,Male,Single,No,9793,3,No,0.2522,Medium
+1201,Research & Development,Manufacturing Director,26,Female,Single,No,8308,1,No,0.1857,Medium
+1202,Research & Development,Laboratory Technician,39,Male,Married,No,13629,4,No,0.0371,Low
+1203,Sales,Sales Executive,41,Male,Married,No,10960,10,No,0.0141,Low
+1204,Sales,Sales Executive,41,Female,Married,No,9286,6,No,0.0071,Low
+1205,Research & Development,Manufacturing Director,37,Male,Married,Yes,11488,7,No,0.0848,Low
+1206,Research & Development,Laboratory Technician,23,Female,Married,No,7753,2,Yes,0.1322,Low
+1207,Research & Development,Laboratory Technician,31,Male,Single,Yes,7207,5,Yes,0.3861,Medium
+1208,Research & Development,Healthcare Representative,33,Male,Married,No,7348,4,No,0.086,Low
+1209,Research & Development,Healthcare Representative,33,Female,Married,Yes,14253,1,Yes,0.1671,Medium
+1210,Research & Development,Laboratory Technician,38,Male,Divorced,No,10431,6,No,0.0871,Low
+1211,Sales,Sales Representative,50,Male,Married,No,11100,4,No,0.2118,Medium
+1212,Sales,Manager,44,Male,Single,Yes,16833,22,No,0.0585,Low
+1213,Research & Development,Research Scientist,28,Male,Married,No,5067,4,No,0.2396,Medium
+1214,Research & Development,Manufacturing Director,43,Male,Single,No,10262,13,No,0.0843,Low
+1215,Research & Development,Research Scientist,43,Female,Married,Yes,15243,8,No,0.0485,Low
+1216,Research & Development,Healthcare Representative,30,Female,Married,Yes,8319,5,No,0.4549,High
+1217,Research & Development,Research Scientist,45,Male,Divorced,No,9528,14,No,0.0107,Low
+1218,Research & Development,Manufacturing Director,36,Male,Single,No,6867,2,Yes,0.3133,Medium
+1219,Sales,Sales Executive,24,Male,Married,No,5312,2,No,0.1817,Medium
+1220,Research & Development,Laboratory Technician,41,Female,Married,No,14655,10,No,0.0186,Low
+1221,Research & Development,Research Director,39,Male,Single,No,13946,1,No,0.0224,Low
+1222,Research & Development,Laboratory Technician,35,Male,Married,No,5415,6,No,0.2091,Medium
+1223,Sales,Manager,37,Male,Single,No,12291,6,No,0.0698,Low
+1224,Research & Development,Research Director,31,Female,Single,No,13123,5,No,0.0594,Low
+1225,Research & Development,Research Director,42,Male,Single,No,14263,5,No,0.0101,Low
+1226,Sales,Sales Executive,37,Male,Divorced,No,5516,7,Yes,0.2084,Medium
+1227,Research & Development,Healthcare Representative,38,Male,Married,No,8138,3,No,0.2086,Medium
+1228,Research & Development,Research Scientist,40,Female,Divorced,No,10376,11,No,0.0466,Low
+1229,Sales,Sales Executive,27,Male,Single,No,5720,2,No,0.0707,Low
+1230,Research & Development,Research Director,29,Male,Married,No,13294,3,No,0.063,Low
+1231,Research & Development,Manufacturing Director,18,Male,Single,No,4981,0,Yes,0.1645,Medium
+1232,Research & Development,Laboratory Technician,42,Male,Single,No,14140,3,No,0.0107,Low
+1233,Research & Development,Laboratory Technician,26,Male,Married,No,9271,3,No,0.0258,Low
+1234,Sales,Sales Representative,38,Female,Divorced,Yes,10698,11,Yes,0.647,High
+1235,Research & Development,Manufacturing Director,40,Female,Divorced,No,9903,7,No,0.128,Low
+1236,Research & Development,Laboratory Technician,42,Male,Married,No,13289,1,No,0.0265,Low
+1237,Research & Development,Research Director,26,Male,Single,No,14048,5,No,0.0255,Low
+1238,Research & Development,Research Scientist,36,Male,Single,No,9590,9,No,0.1101,Low
+1239,Research & Development,Research Scientist,52,Male,Divorced,Yes,17546,12,No,0.0173,Low
+1240,Research & Development,Manufacturing Director,52,Female,Single,No,13295,7,No,0.0189,Low
+1241,Sales,Manager,46,Male,Married,No,17512,8,No,0.0287,Low
+1242,Research & Development,Research Scientist,40,Female,Single,Yes,13160,15,No,0.2154,Medium
+1243,Research & Development,Research Scientist,28,Female,Married,Yes,5183,8,Yes,0.3966,Medium
+1244,Research & Development,Research Scientist,43,Female,Single,No,18109,5,No,0.05,Low
+1245,Research & Development,Healthcare Representative,36,Female,Single,No,8861,5,No,0.0651,Low
+1246,Research & Development,Research Scientist,42,Male,Single,No,7168,8,Yes,0.3101,Medium
+1247,Research & Development,Laboratory Technician,31,Male,Married,No,5395,7,Yes,0.1255,Low
+1248,Research & Development,Research Director,35,Male,Single,No,13593,6,No,0.0237,Low
+1249,Sales,Sales Executive,38,Male,Single,Yes,10623,5,Yes,0.0742,Low
+1250,Sales,Sales Executive,39,Male,Married,No,16072,12,No,0.0089,Low
+1251,Research & Development,Laboratory Technician,41,Female,Married,Yes,11920,3,No,0.3918,Medium
+1252,Research & Development,Healthcare Representative,32,Male,Married,Yes,7974,4,No,0.2175,Medium
+1253,Research & Development,Laboratory Technician,25,Female,Divorced,Yes,6322,5,Yes,0.744,High
+1254,Research & Development,Laboratory Technician,52,Male,Single,No,13441,12,No,0.0088,Low
+1255,Research & Development,Research Scientist,59,Male,Single,No,15577,23,No,0.0046,Low
+1256,Sales,Sales Representative,41,Male,Single,No,9039,6,No,0.0669,Low
+1257,Sales,Sales Representative,25,Male,Divorced,No,4752,4,No,0.1844,Medium
+1258,Sales,Sales Executive,30,Male,Single,No,11574,5,No,0.0156,Low
+1259,Research & Development,Laboratory Technician,42,Female,Married,No,10343,1,Yes,0.1207,Low
+1260,Human Resources,Manager,49,Female,Married,Yes,13704,1,No,0.2308,Medium
+1261,Research & Development,Research Scientist,26,Male,Married,No,4359,4,No,0.3375,Medium
+1262,Research & Development,Research Scientist,36,Male,Divorced,No,5761,4,No,0.1033,Low
+1263,Research & Development,Laboratory Technician,39,Female,Single,Yes,7469,3,No,0.5595,High
+1264,Sales,Sales Executive,45,Male,Single,No,11828,6,No,0.1269,Low
+1265,Research & Development,Research Scientist,34,Male,Single,Yes,11959,7,No,0.3117,Medium
+1266,Sales,Sales Executive,23,Female,Divorced,Yes,7090,2,No,0.5558,High
+1267,Research & Development,Research Scientist,43,Male,Divorced,No,3931,5,No,0.0652,Low
+1268,Human Resources,Human Resources,47,Male,Single,No,12779,4,No,0.0586,Low
+1269,Research & Development,Manufacturing Director,36,Female,Married,No,8489,10,No,0.069,Low
+1270,Research & Development,Manufacturing Director,41,Male,Married,Yes,4113,4,No,0.4502,High
+1271,Human Resources,Human Resources,33,Male,Single,No,4893,3,No,0.4166,Medium
+1272,Research & Development,Healthcare Representative,29,Male,Single,No,3997,4,Yes,0.3115,Medium
+1273,Research & Development,Research Scientist,46,Female,Single,No,9866,7,No,0.0541,Low
+1274,Research & Development,Healthcare Representative,40,Male,Married,No,7649,10,Yes,0.0813,Low
+1275,Research & Development,Laboratory Technician,41,Male,Single,No,7168,8,No,0.292,Medium
+1276,Research & Development,Healthcare Representative,51,Male,Married,No,12121,6,No,0.0758,Low
+1277,Research & Development,Research Scientist,28,Male,Married,No,4476,6,No,0.1853,Medium
+1278,Research & Development,Research Scientist,32,Female,Divorced,Yes,10262,4,Yes,0.2604,Medium
+1279,Sales,Sales Executive,38,Male,Single,Yes,10103,3,Yes,0.4394,High
+1280,Research & Development,Research Scientist,32,Male,Married,No,7700,8,No,0.2412,Medium
+1281,Research & Development,Research Scientist,44,Female,Married,No,14053,9,No,0.0419,Low
+1282,Research & Development,Healthcare Representative,35,Male,Single,No,7812,7,No,0.2289,Medium
+1283,Research & Development,Healthcare Representative,28,Male,Married,No,8702,3,No,0.0603,Low
+1284,Research & Development,Research Scientist,38,Female,Married,No,8503,4,No,0.0808,Low
+1285,Sales,Manager,39,Female,Single,No,13461,14,No,0.0476,Low
+1286,Sales,Sales Representative,45,Male,Single,No,14179,3,No,0.0525,Low
+1287,Research & Development,Healthcare Representative,41,Male,Married,Yes,10395,9,No,0.0409,Low
+1288,Research & Development,Manufacturing Director,41,Male,Single,No,11677,6,No,0.0272,Low
+1289,Research & Development,Manufacturing Director,40,Female,Single,Yes,6422,6,No,0.3574,Medium
+1290,Research & Development,Laboratory Technician,35,Female,Married,No,12589,8,No,0.1002,Low
+1291,Research & Development,Manufacturing Director,31,Male,Married,No,12604,6,No,0.0127,Low
+1292,Sales,Manager,40,Female,Married,No,12309,5,No,0.0402,Low
+1293,Research & Development,Research Scientist,34,Male,Married,No,6770,1,No,0.0989,Low
+1294,Research & Development,Laboratory Technician,52,Male,Divorced,No,8345,9,No,0.0964,Low
+1295,Research & Development,Research Scientist,49,Female,Single,Yes,10537,2,No,0.262,Medium
+1296,Research & Development,Research Director,43,Male,Divorced,Yes,13672,4,No,0.0747,Low
+1297,Research & Development,Laboratory Technician,40,Male,Married,No,8450,7,No,0.0376,Low
+1298,Research & Development,Manufacturing Director,36,Male,Single,No,11358,2,No,0.106,Low
+1299,Sales,Sales Representative,26,Female,Single,No,7022,5,No,0.4111,Medium
+1300,Research & Development,Research Director,35,Female,Single,No,13289,10,No,0.0169,Low
+1301,Research & Development,Research Scientist,38,Female,Divorced,No,10656,4,No,0.091,Low
+1302,Research & Development,Healthcare Representative,39,Male,Single,No,4246,5,Yes,0.1267,Low
+1303,Sales,Manager,41,Female,Single,Yes,13214,3,No,0.4718,High
+1304,Research & Development,Research Scientist,45,Male,Divorced,No,15785,5,No,0.0162,Low
+1305,Sales,Sales Representative,31,Female,Divorced,No,7472,2,No,0.1389,Low
+1306,Sales,Sales Executive,31,Male,Divorced,Yes,5639,5,Yes,0.7882,High
+1307,Research & Development,Manufacturing Director,50,Male,Married,No,8589,2,No,0.0291,Low
+1308,Sales,Sales Executive,44,Female,Married,No,10077,4,No,0.0671,Low
+1309,Research & Development,Research Scientist,33,Male,Married,No,8731,6,No,0.0336,Low
+1310,Sales,Sales Executive,36,Male,Single,Yes,5762,5,Yes,0.6094,High
+1311,Research & Development,Research Scientist,36,Male,Married,Yes,8486,8,No,0.234,Medium
+1312,Sales,Sales Executive,37,Male,Married,No,11274,5,No,0.0062,Low
+1313,Research & Development,Manufacturing Director,41,Female,Single,No,8585,1,No,0.0874,Low
+1314,Research & Development,Laboratory Technician,60,Male,Married,No,11562,2,No,0.014,Low
+1315,Research & Development,Research Scientist,39,Male,Single,Yes,5675,6,Yes,0.7347,High
+1316,Sales,Sales Representative,43,Male,Married,No,13820,12,No,0.0162,Low
+1317,Research & Development,Manufacturing Director,22,Female,Divorced,No,5532,2,No,0.3505,Medium
+1318,Research & Development,Laboratory Technician,33,Male,Married,Yes,8849,6,Yes,0.277,Medium
+1319,Sales,Manager,48,Female,Single,Yes,14289,4,No,0.0914,Low
+1320,Sales,Sales Executive,41,Male,Single,Yes,8369,10,No,0.3334,Medium
+1321,Research & Development,Healthcare Representative,18,Male,Married,Yes,4362,0,No,0.2857,Medium
+1322,Research & Development,Research Scientist,43,Female,Married,Yes,16611,16,No,0.0671,Low
+1323,Research & Development,Healthcare Representative,54,Male,Divorced,Yes,13987,13,No,0.1021,Low
+1324,Sales,Manager,19,Male,Single,Yes,13858,1,No,0.3299,Medium
+1325,Research & Development,Healthcare Representative,51,Female,Married,No,19730,9,No,0.0014,Low
+1326,Sales,Sales Executive,18,Male,Single,No,8498,0,Yes,0.2375,Medium
+1327,Research & Development,Manufacturing Director,45,Male,Married,No,8331,6,No,0.0309,Low
+1328,Research & Development,Laboratory Technician,37,Male,Single,No,11287,8,No,0.1391,Low
+1329,Research & Development,Manufacturing Director,18,Male,Single,Yes,5406,0,Yes,0.7414,High
+1330,Research & Development,Healthcare Representative,41,Female,Single,No,10697,6,No,0.2484,Medium
+1331,Sales,Manager,47,Male,Married,No,12815,15,No,0.0164,Low
+1332,Research & Development,Laboratory Technician,40,Female,Married,No,16853,7,No,0.0037,Low
+1333,Research & Development,Research Scientist,42,Male,Married,Yes,17637,6,No,0.0165,Low
+1334,Human Resources,Human Resources,33,Male,Married,Yes,6489,5,Yes,0.5932,High
+1335,Human Resources,Human Resources,20,Male,Single,No,4241,1,No,0.726,High
+1336,Sales,Sales Executive,43,Female,Single,Yes,14465,2,No,0.0328,Low
+1337,Research & Development,Laboratory Technician,53,Male,Married,Yes,17038,6,No,0.0318,Low
+1338,Research & Development,Healthcare Representative,47,Male,Married,Yes,15315,12,No,0.0148,Low
+1339,Sales,Sales Executive,19,Male,Single,No,6220,1,Yes,0.4616,High
+1340,Research & Development,Research Scientist,23,Male,Single,No,9787,3,No,0.0979,Low
+1341,Research & Development,Research Scientist,29,Male,Divorced,Yes,9156,1,No,0.3187,Medium
+1342,Sales,Manager,23,Female,Married,No,10864,1,No,0.1473,Medium
+1343,Research & Development,Manufacturing Director,37,Male,Married,No,5647,7,No,0.0774,Low
+1344,Research & Development,Research Scientist,41,Male,Married,Yes,13199,16,No,0.0783,Low
+1345,Human Resources,Human Resources,24,Male,Single,No,5125,4,Yes,0.3318,Medium
+1346,Research & Development,Laboratory Technician,44,Male,Single,Yes,7964,2,No,0.611,High
+1347,Research & Development,Research Scientist,42,Female,Married,No,14134,5,No,0.0077,Low
+1348,Research & Development,Manufacturing Director,32,Female,Married,No,4942,4,Yes,0.2299,Medium
+1349,Research & Development,Laboratory Technician,35,Female,Single,No,11289,1,No,0.124,Low
+1350,Research & Development,Research Director,19,Female,Married,No,12314,0,No,0.0183,Low
+1351,Sales,Sales Executive,34,Female,Single,No,9203,4,No,0.0794,Low
+1352,Sales,Sales Representative,37,Male,Married,No,7688,5,No,0.0718,Low
+1353,Research & Development,Research Scientist,39,Male,Married,No,4742,6,No,0.1344,Low
+1354,Research & Development,Research Director,40,Female,Married,No,12341,3,No,0.0658,Low
+1355,Sales,Manager,39,Female,Divorced,No,13975,6,No,0.0537,Low
+1356,Research & Development,Healthcare Representative,35,Female,Married,Yes,4378,7,No,0.8422,High
+1357,Research & Development,Laboratory Technician,40,Female,Married,Yes,7715,9,No,0.5198,High
+1358,Research & Development,Research Scientist,46,Male,Divorced,Yes,15055,6,No,0.0695,Low
+1359,Sales,Sales Representative,36,Female,Married,No,3650,5,Yes,0.3134,Medium
+1360,Research & Development,Healthcare Representative,40,Female,Married,No,12081,2,No,0.0154,Low
+1361,Sales,Sales Executive,35,Female,Married,No,8534,4,No,0.233,Medium
+1362,Research & Development,Laboratory Technician,31,Female,Single,Yes,10771,3,No,0.5358,High
+1363,Research & Development,Laboratory Technician,42,Male,Married,Yes,10149,5,No,0.5793,High
+1364,Research & Development,Healthcare Representative,32,Female,Divorced,Yes,6298,7,Yes,0.7368,High
+1365,Research & Development,Manufacturing Director,40,Male,Single,No,8657,7,No,0.2018,Medium
+1366,Research & Development,Manufacturing Director,37,Male,Single,No,7953,9,No,0.1396,Low
+1367,Research & Development,Manufacturing Director,34,Female,Married,No,8570,6,No,0.0535,Low
+1368,Research & Development,Research Scientist,34,Female,Divorced,No,3735,5,Yes,0.4734,High
+1369,Research & Development,Laboratory Technician,32,Female,Divorced,No,6378,5,No,0.1312,Low
+1370,Research & Development,Research Scientist,22,Male,Divorced,Yes,3882,1,No,0.3928,Medium
+1371,Research & Development,Healthcare Representative,40,Male,Married,Yes,11935,4,No,0.0125,Low
+1372,Sales,Sales Executive,39,Male,Single,No,14127,3,No,0.0705,Low
+1373,Research & Development,Laboratory Technician,45,Female,Single,Yes,12744,9,No,0.3973,Medium
+1374,Sales,Sales Executive,32,Female,Divorced,No,4332,1,No,0.4055,Medium
+1375,Human Resources,Human Resources,54,Male,Married,No,12407,7,No,0.0357,Low
+1376,Research & Development,Manufacturing Director,34,Male,Divorced,No,7838,6,No,0.1074,Low
+1377,Sales,Sales Executive,29,Female,Single,No,7001,5,No,0.0933,Low
+1378,Sales,Sales Executive,28,Male,Divorced,No,5507,1,No,0.3436,Medium
+1379,Research & Development,Healthcare Representative,21,Male,Single,No,4921,2,No,0.6395,High
+1380,Research & Development,Laboratory Technician,51,Female,Divorced,No,7824,3,No,0.1296,Low
+1381,Research & Development,Laboratory Technician,49,Male,Married,No,17038,4,No,0.0175,Low
+1382,Research & Development,Laboratory Technician,42,Male,Married,Yes,16883,13,No,0.0705,Low
+1383,Research & Development,Healthcare Representative,29,Female,Married,No,5292,3,No,0.0696,Low
+1384,Human Resources,Human Resources,53,Male,Divorced,No,7929,10,No,0.019,Low
+1385,Human Resources,Human Resources,34,Male,Married,Yes,12596,7,Yes,0.0372,Low
+1386,Research & Development,Research Director,35,Female,Single,Yes,13657,4,No,0.5056,High
+1387,Sales,Sales Representative,50,Male,Divorced,No,13408,4,No,0.008,Low
+1388,Research & Development,Laboratory Technician,43,Female,Divorced,No,7922,7,No,0.4781,High
+1389,Sales,Sales Representative,57,Male,Single,No,17683,6,No,0.0065,Low
+1390,Research & Development,Laboratory Technician,39,Male,Divorced,No,11651,1,No,0.0086,Low
+1391,Sales,Sales Executive,33,Male,Married,No,8377,3,No,0.0211,Low
+1392,Sales,Sales Executive,31,Female,Single,No,10152,7,No,0.1262,Low
+1393,Research & Development,Laboratory Technician,20,Female,Single,Yes,4376,1,Yes,0.7993,High
+1394,Research & Development,Research Scientist,34,Male,Divorced,No,9052,11,No,0.1963,Medium
+1395,Sales,Sales Executive,47,Female,Married,No,8653,2,No,0.0645,Low
+1396,Research & Development,Research Scientist,42,Female,Married,No,11798,5,No,0.0358,Low
+1397,Research & Development,Laboratory Technician,37,Female,Single,No,3923,9,Yes,0.631,High
+1398,Sales,Sales Executive,28,Female,Single,No,3886,3,Yes,0.4339,Medium
+1399,Research & Development,Research Director,39,Female,Divorced,No,13037,2,No,0.0299,Low
+1400,Research & Development,Research Scientist,46,Female,Single,No,13483,8,No,0.0845,Low
+1401,Research & Development,Manufacturing Director,41,Female,Divorced,Yes,12410,10,Yes,0.1028,Low
+1402,Research & Development,Laboratory Technician,39,Female,Single,No,6066,5,Yes,0.2259,Medium
+1403,Human Resources,Human Resources,30,Male,Divorced,Yes,8531,4,No,0.7468,High
+1404,Research & Development,Research Scientist,45,Male,Single,No,15504,2,No,0.006,Low
+1405,Research & Development,Research Scientist,18,Female,Married,Yes,7541,0,Yes,0.604,High
+1406,Research & Development,Research Scientist,40,Male,Married,No,10406,1,No,0.0311,Low
+1407,Human Resources,Human Resources,60,Male,Divorced,No,7745,12,No,0.04,Low
+1408,Research & Development,Laboratory Technician,23,Female,Married,Yes,5029,1,No,0.6287,High
+1409,Sales,Sales Executive,35,Female,Single,No,7696,3,No,0.1001,Low
+1410,Sales,Sales Executive,37,Female,Married,No,12132,4,No,0.0164,Low
+1411,Sales,Sales Executive,33,Male,Single,Yes,3958,7,Yes,0.7298,High
+1412,Human Resources,Human Resources,46,Male,Married,No,8638,4,No,0.0334,Low
+1413,Sales,Sales Executive,41,Male,Single,No,10919,6,No,0.037,Low
+1414,Sales,Sales Executive,38,Female,Single,No,7931,2,Yes,0.1412,Low
+1415,Research & Development,Laboratory Technician,44,Male,Married,No,11264,11,No,0.0153,Low
+1416,Sales,Sales Executive,37,Female,Single,Yes,4694,4,Yes,0.781,High
+1417,Research & Development,Research Scientist,60,Male,Divorced,Yes,8988,1,No,0.2087,Medium
+1418,Research & Development,Research Director,38,Male,Single,No,13849,4,No,0.1025,Low
+1419,Sales,Sales Executive,39,Female,Divorced,No,10305,3,Yes,0.0758,Low
+1420,Human Resources,Human Resources,22,Female,Divorced,Yes,7246,3,No,0.4291,Medium
+1421,Sales,Sales Executive,32,Male,Single,No,7891,3,Yes,0.3245,Medium
+1422,Research & Development,Research Director,47,Male,Single,No,13979,4,No,0.0389,Low
+1423,Research & Development,Manufacturing Director,25,Male,Divorced,Yes,5166,4,Yes,0.4567,High
+1424,Research & Development,Manufacturing Director,18,Female,Single,No,7150,0,No,0.5583,High
+1425,Research & Development,Research Director,37,Male,Married,No,12590,6,No,0.0102,Low
+1426,Research & Development,Research Scientist,49,Male,Divorced,Yes,16281,3,No,0.0818,Low
+1427,Research & Development,Research Director,37,Male,Divorced,Yes,13964,11,No,0.0283,Low
+1428,Research & Development,Research Scientist,34,Male,Single,Yes,7686,7,No,0.2748,Medium
+1429,Sales,Sales Executive,20,Female,Married,No,5111,2,Yes,0.2454,Medium
+1430,Research & Development,Laboratory Technician,41,Female,Single,Yes,7106,3,No,0.4419,High
+1431,Sales,Sales Executive,43,Female,Single,No,5397,8,No,0.4403,High
+1432,Research & Development,Research Director,21,Female,Married,No,12492,2,No,0.0649,Low
+1433,Research & Development,Research Scientist,47,Male,Single,Yes,12648,8,Yes,0.2601,Medium
+1434,Research & Development,Research Director,44,Male,Single,No,14209,4,No,0.0248,Low
+1435,Research & Development,Laboratory Technician,47,Female,Married,No,13225,6,No,0.0113,Low
+1436,Human Resources,Human Resources,42,Male,Single,Yes,5200,5,No,0.3183,Medium
+1437,Research & Development,Research Director,43,Male,Married,No,12718,7,No,0.0139,Low
+1438,Research & Development,Research Scientist,42,Male,Divorced,Yes,13383,3,No,0.02,Low
+1439,Sales,Manager,45,Female,Married,No,13984,6,No,0.0257,Low
+1440,Human Resources,Human Resources,21,Male,Divorced,Yes,5718,2,No,0.7675,High
+1441,Research & Development,Manufacturing Director,23,Male,Married,No,3630,3,No,0.2448,Medium
+1442,Research & Development,Research Scientist,30,Female,Divorced,No,11223,6,No,0.0902,Low
+1443,Research & Development,Laboratory Technician,36,Female,Single,No,12283,3,No,0.0531,Low
+1444,Research & Development,Manufacturing Director,40,Male,Married,No,4816,7,Yes,0.2577,Medium
+1445,Research & Development,Laboratory Technician,40,Male,Divorced,Yes,11961,8,Yes,0.134,Low
+1446,Research & Development,Research Scientist,47,Male,Single,No,12377,17,No,0.0197,Low
+1447,Sales,Sales Executive,47,Male,Single,Yes,13869,8,No,0.0835,Low
+1448,Research & Development,Healthcare Representative,29,Male,Divorced,Yes,10486,0,No,0.0759,Low
+1449,Research & Development,Research Scientist,39,Male,Divorced,Yes,9093,17,No,0.3534,Medium
+1450,Research & Development,Manufacturing Director,29,Female,Single,No,8910,8,No,0.0866,Low
+1451,Sales,Manager,35,Male,Divorced,No,13498,6,No,0.0107,Low
+1452,Research & Development,Research Scientist,40,Female,Married,Yes,7421,1,No,0.4011,Medium
+1453,Sales,Sales Executive,18,Male,Married,No,4643,0,No,0.4108,Medium
+1454,Sales,Sales Representative,59,Male,Married,No,19683,8,No,0.0024,Low
+1455,Research & Development,Research Scientist,42,Female,Married,No,14536,19,No,0.0227,Low
+1456,Research & Development,Manufacturing Director,32,Male,Single,No,6572,11,No,0.0894,Low
+1457,Research & Development,Manufacturing Director,54,Male,Married,No,14436,15,No,0.0224,Low
+1458,Research & Development,Manufacturing Director,34,Female,Single,No,13926,7,Yes,0.028,Low
+1459,Sales,Sales Executive,38,Female,Married,No,5888,7,No,0.2452,Medium
+1460,Research & Development,Manufacturing Director,33,Female,Married,No,11798,8,No,0.032,Low
+1461,Sales,Sales Executive,52,Male,Single,Yes,17647,3,No,0.0463,Low
+1462,Research & Development,Research Scientist,36,Female,Married,No,5578,6,Yes,0.2037,Medium
+1463,Research & Development,Laboratory Technician,38,Male,Single,No,9916,5,No,0.065,Low
+1464,Research & Development,Research Director,48,Male,Single,No,17797,13,No,0.0045,Low
+1465,Sales,Sales Representative,42,Male,Single,Yes,8420,12,No,0.3324,Medium
+1466,Sales,Sales Executive,37,Female,Divorced,No,7933,9,No,0.1369,Low
+1467,Research & Development,Laboratory Technician,47,Male,Divorced,No,16181,3,No,0.0215,Low
+1468,Research & Development,Research Scientist,60,Female,Married,No,13015,19,No,0.0058,Low
+1469,Sales,Sales Executive,40,Male,Single,Yes,12483,11,No,0.2762,Medium
+1470,Research & Development,Research Scientist,38,Male,Married,No,7164,6,Yes,0.0638,Low

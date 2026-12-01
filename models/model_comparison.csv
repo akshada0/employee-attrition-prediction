@@ -1,0 +1,8 @@
+model,threshold,accuracy,precision,recall,f1,roc_auc,cv_auc_mean,cv_auc_std
+Linear Discriminant (LDA),0.24,0.7663,0.396,0.6154,0.4819,0.7718,0.793,0.0357
+Logistic Regression,0.65,0.788,0.4253,0.5692,0.4868,0.7659,0.7904,0.034
+Random Forest,0.43,0.7065,0.328,0.6308,0.4316,0.7423,0.7839,0.0332
+Gradient Boosting,0.2,0.731,0.3333,0.5231,0.4072,0.7374,0.7682,0.0332
+Naive Bayes (Bayesian),0.57,0.7065,0.3223,0.6,0.4194,0.7081,0.7344,0.0137
+Quadratic Discriminant (QDA),0.34,0.7174,0.3274,0.5692,0.4157,0.702,0.7506,0.0313
+Neural Network (MLP),0.24,0.4891,0.2427,0.8923,0.3816,0.6453,0.6469,0.0475

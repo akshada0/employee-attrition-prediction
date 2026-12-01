@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HR Attrition Analytics Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--ink:#1c2733;--mut:#5b6b7a;--line:#dde3ea;--blue:#1f4e79;--lb:#2e75b6;--or:#c55a11;--red:#c0392b;--amb:#e0a100;--grn:#2e8b57}
+@media(prefers-color-scheme:dark){:root{--bg:#10161d;--card:#18212b;--ink:#e8edf2;--mut:#9aa9b8;--line:#2a3643}}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--blue);color:#fff;padding:16px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+header h1{font-size:20px;margin:0}select{padding:6px 10px;font-size:14px}
+main{padding:20px 24px;max-width:1300px;margin:auto}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.kpi,.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px}
+.kpi b{display:block;font-size:26px;margin-top:4px}.kpi span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px;margin-bottom:16px}
+h2{font-size:15px;margin:0 0 10px}.chart{position:relative;height:260px}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mut)}
+.tag{padding:2px 8px;border-radius:10px;color:#fff;font-size:12px}.High{background:var(--red)}.Medium{background:var(--amb)}.Low{background:var(--grn)}
+.form{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.form label{font-size:12px;color:var(--mut)}.form input,.form select{width:100%;padding:5px}
+#res{font-size:18px;margin-top:12px}small{color:var(--mut)}
+</style></head><body>
+<header><h1>HR Attrition Analytics Platform</h1>
+<div>Department: <select id="dept"></select></div></header>
+<main>
+<div class="kpis" id="kpis"></div>
+<div class="grid">
+ <div class="card"><h2>Attrition by department</h2><div class="chart"><canvas id="c_dept"></canvas></div></div>
+ <div class="card"><h2>Employee risk categories (current employees)</h2><div class="chart"><canvas id="c_risk"></canvas></div></div>
+ <div class="card"><h2>Department-wise attrition trend (leavers per quarter)</h2><div class="chart"><canvas id="c_trend"></canvas></div></div>
+ <div class="card"><h2>Workforce demographics – age bands (attrition % overlay)</h2><div class="chart"><canvas id="c_age"></canvas></div></div>
+ <div class="card"><h2>Gender &amp; marital status – attrition rate %</h2><div class="chart"><canvas id="c_demo"></canvas></div></div>
+ <div class="card"><h2>Top drivers of attrition (permutation importance)</h2><div class="chart"><canvas id="c_imp"></canvas></div></div>
+</div>
+<div class="grid">
+ <div class="card"><h2>Model performance (hold-out set)</h2><table id="mt"></table><small id="mnote"></small></div>
+ <div class="card"><h2>Highest-risk current employees</h2><table id="top"></table></div>
+</div>
+<div class="card"><h2>Attrition prediction – what-if scorer</h2>
+<small>Scores in-browser with the deployed model's coefficients (LDA is linear). Same result as the REST endpoint.</small>
+<div class="form" id="form" style="margin-top:8px"></div><div id="res"></div></div>
+<p><small>Data: synthetic dataset in the IBM HR-Analytics schema (see README). Risk scores are out-of-fold model probabilities.</small></p>
+</main>
+<script>
+const D=__DATA__;const R=D.records;const $=id=>document.getElementById(id);
+const depts=['All',...[...new Set(R.map(r=>r.Department))].sort()];
+$('dept').innerHTML=depts.map(d=>`<option>${d}</option>`).join('');
+const pct=(a,b)=>b?(100*a/b):0;const COL=['#1f4e79','#2e75b6','#c55a11','#e0a100','#2e8b57'];
+let charts={};
+function mk(id,cfg){if(charts[id])charts[id].destroy();charts[id]=new Chart($(id),cfg)}
+const opt=(x={})=>({responsive:true,maintainAspectRatio:false,...x});
+function render(){
+ const sel=$('dept').value;const S=sel==='All'?R:R.filter(r=>r.Department===sel);
+ const left=S.filter(r=>r.Attrition==='Yes'),cur=S.filter(r=>r.Attrition==='No');
+ const high=cur.filter(r=>r.RiskCategory==='High').length;
+ const k=[['Total employees (ever)',S.length],['Current headcount',cur.length],['Attrition rate',pct(left.length,S.length).toFixed(1)+'%'],
+  ['Retention rate',pct(cur.length,S.length).toFixed(1)+'%'],['Avg income – leavers',Math.round(left.reduce((a,r)=>a+r.MonthlyIncome,0)/(left.length||1)).toLocaleString()],
+  ['High-risk current staff',high]];
+ $('kpis').innerHTML=k.map(([a,b])=>`<div class="kpi"><span>${a}</span><b>${b}</b></div>`).join('');
+ const dn=[...new Set(R.map(r=>r.Department))].sort();
+ mk('c_dept',{type:'bar',data:{labels:dn,datasets:[{label:'Attrition %',data:dn.map(d=>pct(R.filter(r=>r.Department===d&&r.Attrition==='Yes').length,R.filter(r=>r.Department===d).length).toFixed(1)),backgroundColor:COL[2]}]},options:opt({plugins:{legend:{display:false}}})});
+ const rc=['Low','Medium','High'].map(c=>cur.filter(r=>r.RiskCategory===c).length);
+ mk('c_risk',{type:'doughnut',data:{labels:['Low','Medium','High'],datasets:[{data:rc,backgroundColor:['#2e8b57','#e0a100','#c0392b']}]},options:opt()});
+ const qs=[...new Set(R.filter(r=>r.ExitQuarter).map(r=>r.ExitQuarter))].sort();
+ mk('c_trend',{type:'line',data:{labels:qs,datasets:dn.map((d,i)=>({label:d,borderColor:COL[i],backgroundColor:COL[i],tension:.25,data:qs.map(q=>R.filter(r=>r.Department===d&&r.ExitQuarter===q).length)}))},options:opt()});
+ const bands=[[18,25],[26,35],[36,45],[46,55],[56,70]];const lab=bands.map(b=>b[0]+'-'+b[1]);
+ const inb=b=>S.filter(r=>r.Age>=b[0]&&r.Age<=b[1]);
+ mk('c_age',{data:{labels:lab,datasets:[{type:'bar',label:'Employees',data:bands.map(b=>inb(b).length),backgroundColor:COL[1],yAxisID:'y'},
+  {type:'line',label:'Attrition %',data:bands.map(b=>pct(inb(b).filter(r=>r.Attrition==='Yes').length,inb(b).length).toFixed(1)),borderColor:COL[2],yAxisID:'y1'}]},
+  options:opt({scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}})});
+ const grp=[['Gender','Male'],['Gender','Female'],['MaritalStatus','Single'],['MaritalStatus','Married'],['MaritalStatus','Divorced']];
+ mk('c_demo',{type:'bar',data:{labels:grp.map(g=>g[1]),datasets:[{label:'Attrition %',backgroundColor:COL[0],data:grp.map(([f,v])=>{const g=S.filter(r=>r[f]===v);return pct(g.filter(r=>r.Attrition==='Yes').length,g.length).toFixed(1)})}]},options:opt({plugins:{legend:{display:false}}})});
+ const tf=Object.entries(D.metrics.top_features);
+ mk('c_imp',{type:'bar',data:{labels:tf.map(x=>x[0]),datasets:[{label:'ΔAUC',data:tf.map(x=>x[1]),backgroundColor:COL[0]}]},options:opt({indexAxis:'y',plugins:{legend:{display:false}}})});
+ $('top').innerHTML='<tr><th>ID</th><th>Dept</th><th>Role</th><th>OT</th><th>Prob.</th><th>Risk</th></tr>'+cur.slice().sort((a,b)=>b.AttritionProbability-a.AttritionProbability).slice(0,10).map(r=>`<tr><td>${r.EmployeeNumber}</td><td>${r.Department}</td><td>${r.JobRole}</td><td>${r.OverTime}</td><td>${(100*r.AttritionProbability).toFixed(0)}%</td><td><span class="tag ${r.RiskCategory}">${r.RiskCategory}</span></td></tr>`).join('');
+}
+const M=D.metrics.comparison;
+$('mt').innerHTML='<tr><th>Model</th><th>AUC</th><th>CV-AUC</th><th>Recall</th><th>Prec.</th><th>F1</th><th>Acc.</th></tr>'+M.map((m,i)=>`<tr${i==0?' style="font-weight:bold"':''}><td>${m.model}</td><td>${m.roc_auc.toFixed(3)}</td><td>${m.cv_auc_mean.toFixed(3)}</td><td>${m.recall.toFixed(2)}</td><td>${m.precision.toFixed(2)}</td><td>${m.f1.toFixed(2)}</td><td>${m.accuracy.toFixed(2)}</td></tr>`).join('');
+$('mnote').textContent='Best model (bold) deployed. Each model uses its own F1-optimal threshold chosen on training data.';
+// what-if
+const L=D.lin;let h='';
+L.num.forEach(c=>h+=`<div><label>${c}</label><input type="number" id="f_${c}" value="${D.defaults[c]}"></div>`);
+L.cat.forEach((c,i)=>h+=`<div><label>${c}</label><select id="f_${c}">${L.cats[i].map(v=>`<option ${v===D.defaults[c]?'selected':''}>${v}</option>`).join('')}</select></div>`);
+$('form').innerHTML=h+'<div style="align-self:end"><button id="go" style="padding:7px 14px">Predict</button></div>';
+function score(v){let z=L.intercept,j=0;L.num.forEach((c,i)=>{z+=L.coef[j++]*((v[c]-L.mean[i])/L.scale[i])});
+ L.cat.forEach((c,i)=>L.cats[i].forEach(cat=>{z+=L.coef[j++]*(v[c]===cat?1:0)}));return 1/(1+Math.exp(-z))}
+$('go').onclick=()=>{const v={};L.num.forEach(c=>v[c]=+$('f_'+c).value);L.cat.forEach(c=>v[c]=$('f_'+c).value);
+ const p=score(v),r=p>=L.cuts.high_from?'High':p>=L.cuts.medium_from?'Medium':'Low';
+ $('res').innerHTML=`Attrition probability: <b>${(100*p).toFixed(1)}%</b> &nbsp; Prediction: <b>${p>=L.threshold?'Will leave':'Will stay'}</b> &nbsp; <span class="tag ${r}">${r} risk</span>`};
+$('dept').onchange=render;render();$('go').click();
+</script></body></html>

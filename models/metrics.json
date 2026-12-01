@@ -1,0 +1,135 @@
+{
+  "best_model": "Linear Discriminant (LDA)",
+  "best_threshold": 0.24,
+  "risk_cutoffs": {
+    "medium_from": 0.1462123569469804,
+    "high_from": 0.4380956790551204
+  },
+  "comparison": [
+    {
+      "model": "Linear Discriminant (LDA)",
+      "threshold": 0.24,
+      "accuracy": 0.7663,
+      "precision": 0.396,
+      "recall": 0.6154,
+      "f1": 0.4819,
+      "roc_auc": 0.7718,
+      "cv_auc_mean": 0.793,
+      "cv_auc_std": 0.0357
+    },
+    {
+      "model": "Logistic Regression",
+      "threshold": 0.65,
+      "accuracy": 0.788,
+      "precision": 0.4253,
+      "recall": 0.5692,
+      "f1": 0.4868,
+      "roc_auc": 0.7659,
+      "cv_auc_mean": 0.7904,
+      "cv_auc_std": 0.034
+    },
+    {
+      "model": "Random Forest",
+      "threshold": 0.43,
+      "accuracy": 0.7065,
+      "precision": 0.328,
+      "recall": 0.6308,
+      "f1": 0.4316,
+      "roc_auc": 0.7423,
+      "cv_auc_mean": 0.7839,
+      "cv_auc_std": 0.0332
+    },
+    {
+      "model": "Gradient Boosting",
+      "threshold": 0.2,
+      "accuracy": 0.731,
+      "precision": 0.3333,
+      "recall": 0.5231,
+      "f1": 0.4072,
+      "roc_auc": 0.7374,
+      "cv_auc_mean": 0.7682,
+      "cv_auc_std": 0.0332
+    },
+    {
+      "model": "Naive Bayes (Bayesian)",
+      "threshold": 0.57,
+      "accuracy": 0.7065,
+      "precision": 0.3223,
+      "recall": 0.6,
+      "f1": 0.4194,
+      "roc_auc": 0.7081,
+      "cv_auc_mean": 0.7344,
+      "cv_auc_std": 0.0137
+    },
+    {
+      "model": "Quadratic Discriminant (QDA)",
+      "threshold": 0.34,
+      "accuracy": 0.7174,
+      "precision": 0.3274,
+      "recall": 0.5692,
+      "f1": 0.4157,
+      "roc_auc": 0.702,
+      "cv_auc_mean": 0.7506,
+      "cv_auc_std": 0.0313
+    },
+    {
+      "model": "Neural Network (MLP)",
+      "threshold": 0.24,
+      "accuracy": 0.4891,
+      "precision": 0.2427,
+      "recall": 0.8923,
+      "f1": 0.3816,
+      "roc_auc": 0.6453,
+      "cv_auc_mean": 0.6469,
+      "cv_auc_std": 0.0475
+    }
+  ],
+  "top_features": {
+    "MonthlyIncome": 0.1789,
+    "OverTime": 0.0564,
+    "Age": 0.0196,
+    "MaritalStatus": 0.0149,
+    "StockOptionLevel": 0.0116,
+    "WorkLifeBalance": 0.0089,
+    "JobRole": 0.0053,
+    "BusinessTravel": 0.0052,
+    "JobSatisfaction": 0.0048,
+    "DistanceFromHome": 0.0047
+  },
+  "bayesian_department_rates": [
+    {
+      "department": "Human Resources",
+      "n": 77,
+      "leavers": 13,
+      "posterior_mean": 0.1772,
+      "ci_low": 0.1017,
+      "ci_high": 0.2681
+    },
+    {
+      "department": "Research & Development",
+      "n": 952,
+      "leavers": 172,
+      "posterior_mean": 0.1813,
+      "ci_low": 0.1575,
+      "ci_high": 0.2064
+    },
+    {
+      "department": "Sales",
+      "n": 441,
+      "leavers": 75,
+      "posterior_mean": 0.1716,
+      "ci_low": 0.1379,
+      "ci_high": 0.208
+    }
+  ],
+  "bayes_theorem_example": {
+    "prior_leave": 0.1769,
+    "p_overtime_given_leave": 0.4962,
+    "p_overtime": 0.2891,
+    "posterior_leave_given_overtime": 0.3035
+  },
+  "lda_separation_welch_t": 20.92,
+  "n_train": 1102,
+  "n_test": 368,
+  "attrition_rate": 0.1769
+}
